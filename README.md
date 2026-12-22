@@ -18,21 +18,18 @@ simulation/
     luna_south_pole_world/ Synthetic terrain package and Gazebo worlds
     run.sh                Start the complete isolated simulation
 
-ros2_ws/
-  src/
-    lunavx_msgs/          ROS 2 interfaces
-    lunavx_ai/            YOLO terrain-perception package
-    lunavx_safety/        Safety supervisor
-    lunavx_planning/      Planning algorithms and ROS 2 planner node
-    lunavx_mission/       Mission-state-machine draft
-
 docs/
   ALGORITHMS.md
+  README.md
+  RESEARCH_AND_DATA.md
 ```
 
-The `ros2_ws` packages are source packages. The Gazebo stack is the complete
-local demonstration and is the recommended starting point for rover-building
-work.
+The Gazebo stack is the complete local demonstration and the recommended
+starting point for rover-building work.
+
+For the collected data inventory, AI training workflow, simulation navigation
+behavior and public research links, see
+[docs/RESEARCH_AND_DATA.md](docs/RESEARCH_AND_DATA.md).
 
 ## Start the Gazebo simulation
 
@@ -72,18 +69,6 @@ The included weights are deterministic synthetic baselines. They are not
 trained from real lunar measurements and must not be interpreted as evidence
 of water or ice.
 
-## Build the ROS 2 workspace
-
-```bash
-cd ros2_ws
-colcon build --symlink-install \
-  --packages-select lunavx_msgs lunavx_ai lunavx_safety lunavx_planning
-source install/setup.bash
-```
-
-The YOLO package requires Ultralytics and a compatible model weight file.
-The repository does not contain a trained `best.onnx` file.
-
 ## What is implemented
 
 - Synthetic 100 m × 100 m lunar-polar terrain.
@@ -93,7 +78,7 @@ The repository does not contain a trained `best.onnx` file.
 - LiDAR/reference-terrain navigation and persistent-obstacle checks.
 - Advisory depth-camera AI terrain reporting.
 - Synthetic drill, sample-report and suspension-feedback demonstration.
-- ROS 2 message, safety, planning and perception source packages.
+- NumPy-only AI APIs and deterministic synthetic baseline weights.
 
 ## What is not implemented
 

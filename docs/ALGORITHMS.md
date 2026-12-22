@@ -6,6 +6,10 @@ algorithms used in lunar/planetary rover engineering contexts. This project
 does not claim to reproduce the exact internal implementations used by
 ISRO or NASA.
 
+For the current collected-data inventory, AI model creation workflow,
+simulation inputs and public research links, see
+[Research, data and model creation](RESEARCH_AND_DATA.md).
+
 The project uses the algorithms as a mission-reference set, then selects a
 specific algorithm for each rover task.
 
