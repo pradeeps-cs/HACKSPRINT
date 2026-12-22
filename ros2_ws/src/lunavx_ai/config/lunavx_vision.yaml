@@ -1,0 +1,9 @@
+lunavx_vision:
+  ros__parameters:
+    model_path: "best.onnx"
+    camera_topic: "/camera/image_raw"
+    output_topic: "/lunavx/terrain_hazards"
+    confidence: 0.25
+    iou: 0.45
+    image_size: 640
+    hazard_threshold: 0.70

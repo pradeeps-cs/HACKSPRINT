@@ -1,0 +1,14 @@
+lunavx_safety:
+  ros__parameters:
+    terrain_topic: "/lunavx/terrain_hazards"
+    health_topic: "/lunavx/rover_health"
+    decision_topic: "/lunavx/safety_decision"
+    slope_limit_degrees: 15.0
+    minimum_obstacle_clearance_m: 0.25
+    maximum_localization_covariance: 1.0
+    minimum_battery_reserve_percent: 20.0
+    minimum_return_reserve_percent: 35.0
+    maximum_battery_temperature_c: 45.0
+    maximum_electronics_temperature_c: 70.0
+    require_communications_for_drive: false
+    decision_rate_hz: 5.0

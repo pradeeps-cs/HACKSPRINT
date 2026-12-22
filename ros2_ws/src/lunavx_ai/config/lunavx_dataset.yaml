@@ -1,0 +1,11 @@
+path: ./data/lunavx
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: boulder
+  1: crater_rim
+  2: steep_slope
+  3: safe_soil
+  4: fiducial
