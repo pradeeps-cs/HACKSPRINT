@@ -1,0 +1,59 @@
+<?xml version="1.0" ?>
+<sdf version="1.8">
+  <world name="lunar_south_pole">
+    <!-- Lunar gravity -->
+    <gravity>0 0 -1.62</gravity>
+
+    <!-- Low-angle polar sun for long lunar shadows -->
+    <light type="directional" name="polar_sun">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 20 0 0 0</pose>
+      <diffuse>0.9 0.9 0.85 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <direction>-0.9 0.2 -0.15</direction>
+    </light>
+
+    <!-- Flat regolith starter surface (swap with heightmap DEM later) -->
+    <model name="lunar_ground">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry><plane><normal>0 0 1</normal><size>100 100</size></plane></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><plane><normal>0 0 1</normal><size>100 100</size></plane></geometry>
+          <material>
+            <ambient>0.35 0.35 0.35 1</ambient>
+            <diffuse>0.45 0.45 0.45 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Sample hazard boulder -->
+    <model name="boulder_01">
+      <static>true</static>
+      <pose>4 2 0.4 0 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><sphere><radius>0.4</radius></sphere></geometry></collision>
+        <visual name="visual">
+          <geometry><sphere><radius>0.4</radius></sphere></geometry>
+          <material><diffuse>0.25 0.25 0.25 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Habitat base landmark -->
+    <model name="lunar_habitat">
+      <static>true</static>
+      <pose>-5 0 1.0 0 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>3 3 2</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>3 3 2</size></box></geometry>
+          <material><diffuse>0.8 0.8 0.85 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+  </world>
+</sdf>
