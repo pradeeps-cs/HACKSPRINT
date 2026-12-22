@@ -1,0 +1,2951 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="luna_rover">
+  <link name="base_link">
+    <inertial>
+      <mass value="42" />
+      <inertia ixx="4.7" iyy="8.3" izz="9.9" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="chamfered_insulated_hull">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/hull.obj" />
+      </geometry>
+      <material name="chamfered_insulated_hull_mat">
+        <color rgba="0.64 0.48 0.22 1" />
+      </material>
+    </visual>
+    <visual name="reinforced_deck">
+      <origin xyz="0 0 0.225" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/deck.obj" />
+      </geometry>
+      <material name="reinforced_deck_mat">
+        <color rgba="0.6 0.65 0.69 1" />
+      </material>
+    </visual>
+    <visual name="rail_-0.46">
+      <origin xyz="0 -0.46 -0.05" rpy="0 0 0" />
+      <geometry>
+        <box size="1.42 0.045 0.075" />
+      </geometry>
+      <material name="rail_-0.46_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="motor_mount_-0.51_-0.46">
+      <origin xyz="-0.51 -0.46 -0.15" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.105" length="0.32" />
+      </geometry>
+      <material name="motor_mount_-0.51_-0.46_mat">
+        <color rgba="0.6 0.65 0.69 1" />
+      </material>
+    </visual>
+    <visual name="motor_mount_0.51_-0.46">
+      <origin xyz="0.51 -0.46 -0.15" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.105" length="0.32" />
+      </geometry>
+      <material name="motor_mount_0.51_-0.46_mat">
+        <color rgba="0.6 0.65 0.69 1" />
+      </material>
+    </visual>
+    <visual name="rail_0.46">
+      <origin xyz="0 0.46 -0.05" rpy="0 0 0" />
+      <geometry>
+        <box size="1.42 0.045 0.075" />
+      </geometry>
+      <material name="rail_0.46_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="motor_mount_-0.51_0.46">
+      <origin xyz="-0.51 0.46 -0.15" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.105" length="0.32" />
+      </geometry>
+      <material name="motor_mount_-0.51_0.46_mat">
+        <color rgba="0.6 0.65 0.69 1" />
+      </material>
+    </visual>
+    <visual name="motor_mount_0.51_0.46">
+      <origin xyz="0.51 0.46 -0.15" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.105" length="0.32" />
+      </geometry>
+      <material name="motor_mount_0.51_0.46_mat">
+        <color rgba="0.6 0.65 0.69 1" />
+      </material>
+    </visual>
+    <visual name="bumper_-0.68">
+      <origin xyz="-0.68 0 -0.13" rpy="0 0 0" />
+      <geometry>
+        <box size="0.08 0.83 0.065" />
+      </geometry>
+      <material name="bumper_-0.68_mat">
+        <color rgba="0.6 0.65 0.69 1" />
+      </material>
+    </visual>
+    <visual name="bumper_0.68">
+      <origin xyz="0.68 0 -0.13" rpy="0 0 0" />
+      <geometry>
+        <box size="0.08 0.83 0.065" />
+      </geometry>
+      <material name="bumper_0.68_mat">
+        <color rgba="0.6 0.65 0.69 1" />
+      </material>
+    </visual>
+    <visual name="science_module">
+      <origin xyz="-0.25 0 0.39" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/payload.obj" />
+      </geometry>
+      <material name="science_module_mat">
+        <color rgba="0.82 0.69 0.39 1" />
+      </material>
+    </visual>
+    <visual name="radiator">
+      <origin xyz="-0.42 0 0.39" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/payload.obj" />
+      </geometry>
+      <material name="radiator_mat">
+        <color rgba="0.8 0.83 0.84 1" />
+      </material>
+    </visual>
+    <visual name="radiator_fin0">
+      <origin xyz="-0.62 0 0.525" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.38 0.035" />
+      </geometry>
+      <material name="radiator_fin0_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="radiator_fin1">
+      <origin xyz="-0.565 0 0.525" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.38 0.035" />
+      </geometry>
+      <material name="radiator_fin1_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="radiator_fin2">
+      <origin xyz="-0.51 0 0.525" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.38 0.035" />
+      </geometry>
+      <material name="radiator_fin2_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="radiator_fin3">
+      <origin xyz="-0.45499999999999996 0 0.525" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.38 0.035" />
+      </geometry>
+      <material name="radiator_fin3_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="radiator_fin4">
+      <origin xyz="-0.4 0 0.525" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.38 0.035" />
+      </geometry>
+      <material name="radiator_fin4_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="radiator_fin5">
+      <origin xyz="-0.345 0 0.525" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.38 0.035" />
+      </geometry>
+      <material name="radiator_fin5_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="radiator_fin6">
+      <origin xyz="-0.29 0 0.525" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.38 0.035" />
+      </geometry>
+      <material name="radiator_fin6_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="solar_panel_-1">
+      <origin xyz="-0.17 -0.34 0.61" rpy="-0.12 0 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/panel.obj" />
+      </geometry>
+      <material name="solar_panel_-1_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_0_0">
+      <origin xyz="-0.4525 -0.529 0.6726800000000001" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_0_0_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_0_1">
+      <origin xyz="-0.4525 -0.403 0.65756" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_0_1_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_0_2">
+      <origin xyz="-0.4525 -0.277 0.64244" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_0_2_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_0_3">
+      <origin xyz="-0.4525 -0.15100000000000002 0.62732" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_0_3_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_1_0">
+      <origin xyz="-0.3395 -0.529 0.6726800000000001" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_1_0_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_1_1">
+      <origin xyz="-0.3395 -0.403 0.65756" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_1_1_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_1_2">
+      <origin xyz="-0.3395 -0.277 0.64244" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_1_2_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_1_3">
+      <origin xyz="-0.3395 -0.15100000000000002 0.62732" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_1_3_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_2_0">
+      <origin xyz="-0.2265 -0.529 0.6726800000000001" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_2_0_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_2_1">
+      <origin xyz="-0.2265 -0.403 0.65756" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_2_1_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_2_2">
+      <origin xyz="-0.2265 -0.277 0.64244" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_2_2_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_2_3">
+      <origin xyz="-0.2265 -0.15100000000000002 0.62732" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_2_3_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_3_0">
+      <origin xyz="-0.11350000000000002 -0.529 0.6726800000000001" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_3_0_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_3_1">
+      <origin xyz="-0.11350000000000002 -0.403 0.65756" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_3_1_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_3_2">
+      <origin xyz="-0.11350000000000002 -0.277 0.64244" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_3_2_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_3_3">
+      <origin xyz="-0.11350000000000002 -0.15100000000000002 0.62732" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_3_3_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_4_0">
+      <origin xyz="-0.0005000000000000004 -0.529 0.6726800000000001" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_4_0_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_4_1">
+      <origin xyz="-0.0005000000000000004 -0.403 0.65756" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_4_1_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_4_2">
+      <origin xyz="-0.0005000000000000004 -0.277 0.64244" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_4_2_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_4_3">
+      <origin xyz="-0.0005000000000000004 -0.15100000000000002 0.62732" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_4_3_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_5_0">
+      <origin xyz="0.11250000000000002 -0.529 0.6726800000000001" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_5_0_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_5_1">
+      <origin xyz="0.11250000000000002 -0.403 0.65756" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_5_1_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_5_2">
+      <origin xyz="0.11250000000000002 -0.277 0.64244" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_5_2_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_-1_5_3">
+      <origin xyz="0.11250000000000002 -0.15100000000000002 0.62732" rpy="-0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_-1_5_3_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="solar_panel_1">
+      <origin xyz="-0.17 0.34 0.61" rpy="0.12 0 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/panel.obj" />
+      </geometry>
+      <material name="solar_panel_1_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_0_0">
+      <origin xyz="-0.4525 0.15100000000000002 0.62732" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_0_0_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_0_1">
+      <origin xyz="-0.4525 0.277 0.64244" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_0_1_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_0_2">
+      <origin xyz="-0.4525 0.403 0.65756" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_0_2_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_0_3">
+      <origin xyz="-0.4525 0.529 0.6726800000000001" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_0_3_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_1_0">
+      <origin xyz="-0.3395 0.15100000000000002 0.62732" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_1_0_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_1_1">
+      <origin xyz="-0.3395 0.277 0.64244" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_1_1_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_1_2">
+      <origin xyz="-0.3395 0.403 0.65756" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_1_2_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_1_3">
+      <origin xyz="-0.3395 0.529 0.6726800000000001" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_1_3_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_2_0">
+      <origin xyz="-0.2265 0.15100000000000002 0.62732" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_2_0_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_2_1">
+      <origin xyz="-0.2265 0.277 0.64244" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_2_1_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_2_2">
+      <origin xyz="-0.2265 0.403 0.65756" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_2_2_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_2_3">
+      <origin xyz="-0.2265 0.529 0.6726800000000001" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_2_3_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_3_0">
+      <origin xyz="-0.11350000000000002 0.15100000000000002 0.62732" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_3_0_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_3_1">
+      <origin xyz="-0.11350000000000002 0.277 0.64244" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_3_1_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_3_2">
+      <origin xyz="-0.11350000000000002 0.403 0.65756" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_3_2_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_3_3">
+      <origin xyz="-0.11350000000000002 0.529 0.6726800000000001" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_3_3_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_4_0">
+      <origin xyz="-0.0005000000000000004 0.15100000000000002 0.62732" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_4_0_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_4_1">
+      <origin xyz="-0.0005000000000000004 0.277 0.64244" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_4_1_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_4_2">
+      <origin xyz="-0.0005000000000000004 0.403 0.65756" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_4_2_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_4_3">
+      <origin xyz="-0.0005000000000000004 0.529 0.6726800000000001" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_4_3_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_5_0">
+      <origin xyz="0.11250000000000002 0.15100000000000002 0.62732" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_5_0_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_5_1">
+      <origin xyz="0.11250000000000002 0.277 0.64244" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_5_1_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_5_2">
+      <origin xyz="0.11250000000000002 0.403 0.65756" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_5_2_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="cell_1_5_3">
+      <origin xyz="0.11250000000000002 0.529 0.6726800000000001" rpy="0.12 0 0" />
+      <geometry>
+        <box size="0.105 0.115 0.009" />
+      </geometry>
+      <material name="cell_1_5_3_mat">
+        <color rgba="0.045 0.105 0.22 1" />
+      </material>
+    </visual>
+    <visual name="antenna_post">
+      <origin xyz="-0.61 0 0.62" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.022" length="0.48" />
+      </geometry>
+      <material name="antenna_post_mat">
+        <color rgba="0.6 0.65 0.69 1" />
+      </material>
+    </visual>
+    <visual name="antenna">
+      <origin xyz="-0.61 0 0.88" rpy="0 0.45 0" />
+      <geometry>
+        <cylinder radius="0.13" length="0.07" />
+      </geometry>
+      <material name="antenna_mat">
+        <color rgba="0.8 0.83 0.84 1" />
+      </material>
+    </visual>
+    <visual name="front_bumper_lamp_left">
+      <origin xyz="0.69 0.28 0.05" rpy="0 0 0" />
+      <geometry>
+        <box size="0.04 0.11 0.06" />
+      </geometry>
+      <material name="front_bumper_lamp_left_mat">
+        <color rgba="0.8 0.83 0.84 1" />
+      </material>
+    </visual>
+    <visual name="front_bumper_lamp_right">
+      <origin xyz="0.69 -0.28 0.05" rpy="0 0 0" />
+      <geometry>
+        <box size="0.04 0.11 0.06" />
+      </geometry>
+      <material name="front_bumper_lamp_right_mat">
+        <color rgba="0.8 0.83 0.84 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="front_left_wheel">
+    <inertial>
+      <mass value="3.2" />
+      <inertia ixx="0.11" iyy="0.16" izz="0.11" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="metal_rim">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/wheel.obj" />
+      </geometry>
+      <material name="metal_rim_mat">
+        <color rgba="0.6 0.65 0.69 1" />
+      </material>
+    </visual>
+    <visual name="hub">
+      <origin xyz="0 0 0" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.105" length="0.23" />
+      </geometry>
+      <material name="hub_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="hub_cap">
+      <origin xyz="0 0 0" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.064" length="0.25" />
+      </geometry>
+      <material name="hub_cap_mat">
+        <color rgba="0.82 0.69 0.39 1" />
+      </material>
+    </visual>
+    <visual name="grouser_0">
+      <origin xyz="0.0 0 0.299" rpy="0 0.0 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_0_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_1">
+      <origin xyz="0.0773868944856537 0 0.28881182206043143" rpy="0 0.2617993877991494 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_1_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_2">
+      <origin xyz="0.14949999999999997 0 0.2589415957315472" rpy="0 0.5235987755982988 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_2_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_3">
+      <origin xyz="0.21142492757477768 0 0.2114249275747777" rpy="0 0.7853981633974483 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_3_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_4">
+      <origin xyz="0.2589415957315471 0 0.14950000000000002" rpy="0 1.0471975511965976 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_4_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_5">
+      <origin xyz="0.28881182206043143 0 0.0773868944856537" rpy="0 1.3089969389957472 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_5_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_6">
+      <origin xyz="0.299 0 1.830846964725293e-17" rpy="0 1.5707963267948966 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_6_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_7">
+      <origin xyz="0.28881182206043143 0 -0.07738689448565367" rpy="0 1.832595714594046 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_7_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_8">
+      <origin xyz="0.2589415957315472 0 -0.14949999999999994" rpy="0 2.0943951023931953 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_8_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_9">
+      <origin xyz="0.2114249275747777 0 -0.21142492757477768" rpy="0 2.356194490192345 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_9_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_10">
+      <origin xyz="0.14949999999999997 0 -0.2589415957315472" rpy="0 2.6179938779914944 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_10_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_11">
+      <origin xyz="0.07738689448565378 0 -0.2888118220604314" rpy="0 2.8797932657906435 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_11_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_12">
+      <origin xyz="3.661693929450586e-17 0 -0.299" rpy="0 3.141592653589793 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_12_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_13">
+      <origin xyz="-0.07738689448565371 0 -0.28881182206043143" rpy="0 3.4033920413889427 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_13_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_14">
+      <origin xyz="-0.1494999999999999 0 -0.2589415957315472" rpy="0 3.665191429188092 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_14_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_15">
+      <origin xyz="-0.21142492757477757 0 -0.21142492757477782" rpy="0 3.926990816987241 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_15_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_16">
+      <origin xyz="-0.25894159573154707 0 -0.14950000000000013" rpy="0 4.1887902047863905 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_16_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_17">
+      <origin xyz="-0.28881182206043143 0 -0.07738689448565367" rpy="0 4.4505895925855405 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_17_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_18">
+      <origin xyz="-0.299 0 -5.4925408941758787e-17" rpy="0 4.71238898038469 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_18_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_19">
+      <origin xyz="-0.28881182206043143 0 0.07738689448565357" rpy="0 4.974188368183839 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_19_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_20">
+      <origin xyz="-0.2589415957315471 0 0.14950000000000002" rpy="0 5.235987755982989 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_20_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_21">
+      <origin xyz="-0.21142492757477774 0 0.21142492757477765" rpy="0 5.497787143782138 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_21_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_22">
+      <origin xyz="-0.14950000000000013 0 0.25894159573154707" rpy="0 5.759586531581287 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_22_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_23">
+      <origin xyz="-0.07738689448565395 0 0.2888118220604313" rpy="0 6.021385919380436 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_23_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="front_left_wheel_joint" type="continuous">
+    <parent link="front_left_suspension" />
+    <child link="front_left_wheel" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="rear_left_wheel">
+    <inertial>
+      <mass value="3.2" />
+      <inertia ixx="0.11" iyy="0.16" izz="0.11" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="metal_rim">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/wheel.obj" />
+      </geometry>
+      <material name="metal_rim_mat">
+        <color rgba="0.6 0.65 0.69 1" />
+      </material>
+    </visual>
+    <visual name="hub">
+      <origin xyz="0 0 0" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.105" length="0.23" />
+      </geometry>
+      <material name="hub_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="hub_cap">
+      <origin xyz="0 0 0" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.064" length="0.25" />
+      </geometry>
+      <material name="hub_cap_mat">
+        <color rgba="0.82 0.69 0.39 1" />
+      </material>
+    </visual>
+    <visual name="grouser_0">
+      <origin xyz="0.0 0 0.299" rpy="0 0.0 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_0_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_1">
+      <origin xyz="0.0773868944856537 0 0.28881182206043143" rpy="0 0.2617993877991494 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_1_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_2">
+      <origin xyz="0.14949999999999997 0 0.2589415957315472" rpy="0 0.5235987755982988 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_2_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_3">
+      <origin xyz="0.21142492757477768 0 0.2114249275747777" rpy="0 0.7853981633974483 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_3_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_4">
+      <origin xyz="0.2589415957315471 0 0.14950000000000002" rpy="0 1.0471975511965976 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_4_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_5">
+      <origin xyz="0.28881182206043143 0 0.0773868944856537" rpy="0 1.3089969389957472 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_5_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_6">
+      <origin xyz="0.299 0 1.830846964725293e-17" rpy="0 1.5707963267948966 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_6_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_7">
+      <origin xyz="0.28881182206043143 0 -0.07738689448565367" rpy="0 1.832595714594046 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_7_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_8">
+      <origin xyz="0.2589415957315472 0 -0.14949999999999994" rpy="0 2.0943951023931953 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_8_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_9">
+      <origin xyz="0.2114249275747777 0 -0.21142492757477768" rpy="0 2.356194490192345 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_9_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_10">
+      <origin xyz="0.14949999999999997 0 -0.2589415957315472" rpy="0 2.6179938779914944 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_10_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_11">
+      <origin xyz="0.07738689448565378 0 -0.2888118220604314" rpy="0 2.8797932657906435 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_11_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_12">
+      <origin xyz="3.661693929450586e-17 0 -0.299" rpy="0 3.141592653589793 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_12_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_13">
+      <origin xyz="-0.07738689448565371 0 -0.28881182206043143" rpy="0 3.4033920413889427 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_13_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_14">
+      <origin xyz="-0.1494999999999999 0 -0.2589415957315472" rpy="0 3.665191429188092 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_14_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_15">
+      <origin xyz="-0.21142492757477757 0 -0.21142492757477782" rpy="0 3.926990816987241 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_15_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_16">
+      <origin xyz="-0.25894159573154707 0 -0.14950000000000013" rpy="0 4.1887902047863905 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_16_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_17">
+      <origin xyz="-0.28881182206043143 0 -0.07738689448565367" rpy="0 4.4505895925855405 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_17_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_18">
+      <origin xyz="-0.299 0 -5.4925408941758787e-17" rpy="0 4.71238898038469 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_18_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_19">
+      <origin xyz="-0.28881182206043143 0 0.07738689448565357" rpy="0 4.974188368183839 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_19_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_20">
+      <origin xyz="-0.2589415957315471 0 0.14950000000000002" rpy="0 5.235987755982989 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_20_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_21">
+      <origin xyz="-0.21142492757477774 0 0.21142492757477765" rpy="0 5.497787143782138 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_21_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_22">
+      <origin xyz="-0.14950000000000013 0 0.25894159573154707" rpy="0 5.759586531581287 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_22_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_23">
+      <origin xyz="-0.07738689448565395 0 0.2888118220604313" rpy="0 6.021385919380436 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_23_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="rear_left_wheel_joint" type="continuous">
+    <parent link="rear_left_suspension" />
+    <child link="rear_left_wheel" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="front_right_wheel">
+    <inertial>
+      <mass value="3.2" />
+      <inertia ixx="0.11" iyy="0.16" izz="0.11" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="metal_rim">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/wheel.obj" />
+      </geometry>
+      <material name="metal_rim_mat">
+        <color rgba="0.6 0.65 0.69 1" />
+      </material>
+    </visual>
+    <visual name="hub">
+      <origin xyz="0 0 0" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.105" length="0.23" />
+      </geometry>
+      <material name="hub_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="hub_cap">
+      <origin xyz="0 0 0" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.064" length="0.25" />
+      </geometry>
+      <material name="hub_cap_mat">
+        <color rgba="0.82 0.69 0.39 1" />
+      </material>
+    </visual>
+    <visual name="grouser_0">
+      <origin xyz="0.0 0 0.299" rpy="0 0.0 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_0_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_1">
+      <origin xyz="0.0773868944856537 0 0.28881182206043143" rpy="0 0.2617993877991494 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_1_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_2">
+      <origin xyz="0.14949999999999997 0 0.2589415957315472" rpy="0 0.5235987755982988 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_2_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_3">
+      <origin xyz="0.21142492757477768 0 0.2114249275747777" rpy="0 0.7853981633974483 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_3_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_4">
+      <origin xyz="0.2589415957315471 0 0.14950000000000002" rpy="0 1.0471975511965976 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_4_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_5">
+      <origin xyz="0.28881182206043143 0 0.0773868944856537" rpy="0 1.3089969389957472 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_5_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_6">
+      <origin xyz="0.299 0 1.830846964725293e-17" rpy="0 1.5707963267948966 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_6_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_7">
+      <origin xyz="0.28881182206043143 0 -0.07738689448565367" rpy="0 1.832595714594046 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_7_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_8">
+      <origin xyz="0.2589415957315472 0 -0.14949999999999994" rpy="0 2.0943951023931953 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_8_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_9">
+      <origin xyz="0.2114249275747777 0 -0.21142492757477768" rpy="0 2.356194490192345 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_9_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_10">
+      <origin xyz="0.14949999999999997 0 -0.2589415957315472" rpy="0 2.6179938779914944 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_10_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_11">
+      <origin xyz="0.07738689448565378 0 -0.2888118220604314" rpy="0 2.8797932657906435 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_11_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_12">
+      <origin xyz="3.661693929450586e-17 0 -0.299" rpy="0 3.141592653589793 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_12_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_13">
+      <origin xyz="-0.07738689448565371 0 -0.28881182206043143" rpy="0 3.4033920413889427 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_13_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_14">
+      <origin xyz="-0.1494999999999999 0 -0.2589415957315472" rpy="0 3.665191429188092 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_14_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_15">
+      <origin xyz="-0.21142492757477757 0 -0.21142492757477782" rpy="0 3.926990816987241 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_15_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_16">
+      <origin xyz="-0.25894159573154707 0 -0.14950000000000013" rpy="0 4.1887902047863905 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_16_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_17">
+      <origin xyz="-0.28881182206043143 0 -0.07738689448565367" rpy="0 4.4505895925855405 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_17_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_18">
+      <origin xyz="-0.299 0 -5.4925408941758787e-17" rpy="0 4.71238898038469 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_18_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_19">
+      <origin xyz="-0.28881182206043143 0 0.07738689448565357" rpy="0 4.974188368183839 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_19_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_20">
+      <origin xyz="-0.2589415957315471 0 0.14950000000000002" rpy="0 5.235987755982989 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_20_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_21">
+      <origin xyz="-0.21142492757477774 0 0.21142492757477765" rpy="0 5.497787143782138 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_21_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_22">
+      <origin xyz="-0.14950000000000013 0 0.25894159573154707" rpy="0 5.759586531581287 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_22_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_23">
+      <origin xyz="-0.07738689448565395 0 0.2888118220604313" rpy="0 6.021385919380436 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_23_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="front_right_wheel_joint" type="continuous">
+    <parent link="front_right_suspension" />
+    <child link="front_right_wheel" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="rear_right_wheel">
+    <inertial>
+      <mass value="3.2" />
+      <inertia ixx="0.11" iyy="0.16" izz="0.11" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="metal_rim">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/wheel.obj" />
+      </geometry>
+      <material name="metal_rim_mat">
+        <color rgba="0.6 0.65 0.69 1" />
+      </material>
+    </visual>
+    <visual name="hub">
+      <origin xyz="0 0 0" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.105" length="0.23" />
+      </geometry>
+      <material name="hub_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="hub_cap">
+      <origin xyz="0 0 0" rpy="1.5707963267948966 0 0" />
+      <geometry>
+        <cylinder radius="0.064" length="0.25" />
+      </geometry>
+      <material name="hub_cap_mat">
+        <color rgba="0.82 0.69 0.39 1" />
+      </material>
+    </visual>
+    <visual name="grouser_0">
+      <origin xyz="0.0 0 0.299" rpy="0 0.0 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_0_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_1">
+      <origin xyz="0.0773868944856537 0 0.28881182206043143" rpy="0 0.2617993877991494 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_1_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_2">
+      <origin xyz="0.14949999999999997 0 0.2589415957315472" rpy="0 0.5235987755982988 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_2_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_3">
+      <origin xyz="0.21142492757477768 0 0.2114249275747777" rpy="0 0.7853981633974483 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_3_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_4">
+      <origin xyz="0.2589415957315471 0 0.14950000000000002" rpy="0 1.0471975511965976 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_4_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_5">
+      <origin xyz="0.28881182206043143 0 0.0773868944856537" rpy="0 1.3089969389957472 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_5_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_6">
+      <origin xyz="0.299 0 1.830846964725293e-17" rpy="0 1.5707963267948966 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_6_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_7">
+      <origin xyz="0.28881182206043143 0 -0.07738689448565367" rpy="0 1.832595714594046 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_7_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_8">
+      <origin xyz="0.2589415957315472 0 -0.14949999999999994" rpy="0 2.0943951023931953 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_8_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_9">
+      <origin xyz="0.2114249275747777 0 -0.21142492757477768" rpy="0 2.356194490192345 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_9_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_10">
+      <origin xyz="0.14949999999999997 0 -0.2589415957315472" rpy="0 2.6179938779914944 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_10_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_11">
+      <origin xyz="0.07738689448565378 0 -0.2888118220604314" rpy="0 2.8797932657906435 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_11_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_12">
+      <origin xyz="3.661693929450586e-17 0 -0.299" rpy="0 3.141592653589793 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_12_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_13">
+      <origin xyz="-0.07738689448565371 0 -0.28881182206043143" rpy="0 3.4033920413889427 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_13_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_14">
+      <origin xyz="-0.1494999999999999 0 -0.2589415957315472" rpy="0 3.665191429188092 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_14_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_15">
+      <origin xyz="-0.21142492757477757 0 -0.21142492757477782" rpy="0 3.926990816987241 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_15_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_16">
+      <origin xyz="-0.25894159573154707 0 -0.14950000000000013" rpy="0 4.1887902047863905 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_16_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_17">
+      <origin xyz="-0.28881182206043143 0 -0.07738689448565367" rpy="0 4.4505895925855405 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_17_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_18">
+      <origin xyz="-0.299 0 -5.4925408941758787e-17" rpy="0 4.71238898038469 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_18_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_19">
+      <origin xyz="-0.28881182206043143 0 0.07738689448565357" rpy="0 4.974188368183839 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_19_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_20">
+      <origin xyz="-0.2589415957315471 0 0.14950000000000002" rpy="0 5.235987755982989 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_20_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_21">
+      <origin xyz="-0.21142492757477774 0 0.21142492757477765" rpy="0 5.497787143782138 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_21_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_22">
+      <origin xyz="-0.14950000000000013 0 0.25894159573154707" rpy="0 5.759586531581287 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_22_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="grouser_23">
+      <origin xyz="-0.07738689448565395 0 0.2888118220604313" rpy="0 6.021385919380436 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/traction_lug.obj" />
+      </geometry>
+      <material name="grouser_23_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="rear_right_wheel_joint" type="continuous">
+    <parent link="rear_right_suspension" />
+    <child link="rear_right_wheel" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="mast_link">
+    <inertial>
+      <mass value="1.5" />
+      <inertia ixx="0.04" iyy="0.04" izz="0.02" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="mast_tube">
+      <origin xyz="0 0 0.2" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.042" length="0.72" />
+      </geometry>
+      <material name="mast_tube_mat">
+        <color rgba="0.6 0.65 0.69 1" />
+      </material>
+    </visual>
+    <visual name="mast_base">
+      <origin xyz="0 0 -0.15" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.22 0.12" />
+      </geometry>
+      <material name="mast_base_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="mast_mount" type="fixed">
+    <parent link="base_link" />
+    <child link="mast_link" />
+    <origin xyz="0.37 0.0 0.55" rpy="0 0 0" />
+  </joint>
+  <link name="lidar_link">
+    <inertial>
+      <mass value="0.35" />
+      <inertia ixx="0.003" iyy="0.003" izz="0.004" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="lower_case">
+      <origin xyz="0 0 -0.047" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.09" length="0.055" />
+      </geometry>
+      <material name="lower_case_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="laser_window">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.084" length="0.045" />
+      </geometry>
+      <material name="laser_window_mat">
+        <color rgba="0.06 0.07 0.08 1" />
+      </material>
+    </visual>
+    <visual name="cap">
+      <origin xyz="0 0 0.042" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.097" length="0.035" />
+      </geometry>
+      <material name="cap_mat">
+        <color rgba="0.6 0.65 0.69 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="lidar_mount" type="fixed">
+    <parent link="mast_link" />
+    <child link="lidar_link" />
+    <origin xyz="0.0 0.0 0.6399999999999999" rpy="0 0 0" />
+  </joint>
+  <link name="imu_link">
+    <inertial>
+      <mass value="0.08" />
+      <inertia ixx="0.001" iyy="0.001" izz="0.001" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="imu_mount" type="fixed">
+    <parent link="base_link" />
+    <child link="imu_link" />
+    <origin xyz="0.0 0.0 0.02" rpy="0 0 0" />
+  </joint>
+  <link name="camera_link">
+    <inertial>
+      <mass value="0.35" />
+      <inertia ixx="0.004" iyy="0.004" izz="0.004" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="stereo_head">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/head.obj" />
+      </geometry>
+      <material name="stereo_head_mat">
+        <color rgba="0.6 0.65 0.69 1" />
+      </material>
+    </visual>
+    <visual name="lens_-0.07">
+      <origin xyz="0.14 -0.07 0" rpy="0 1.5707963267948966 0" />
+      <geometry>
+        <cylinder radius="0.026" length="0.024" />
+      </geometry>
+      <material name="lens_-0.07_mat">
+        <color rgba="0.06 0.07 0.08 1" />
+      </material>
+    </visual>
+    <visual name="lens_0.07">
+      <origin xyz="0.14 0.07 0" rpy="0 1.5707963267948966 0" />
+      <geometry>
+        <cylinder radius="0.026" length="0.024" />
+      </geometry>
+      <material name="lens_0.07_mat">
+        <color rgba="0.06 0.07 0.08 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="camera_mount" type="fixed">
+    <parent link="mast_link" />
+    <child link="camera_link" />
+    <origin xyz="0.12 0.0 0.38" rpy="0 0 0" />
+  </joint>
+  <link name="camera_optical_frame" />
+  <joint name="camera_optical_joint" type="fixed">
+    <parent link="camera_link" />
+    <child link="camera_optical_frame" />
+    <origin xyz=".15 0 0" rpy="-1.832595714594046 0 -1.5707963267948966" />
+  </joint>
+  <link name="lamp_left">
+    <inertial>
+      <mass value="0.12" />
+      <inertia ixx="0.001" iyy="0.001" izz="0.001" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="lamp_left_mount" type="fixed">
+    <parent link="base_link" />
+    <child link="lamp_left" />
+    <origin xyz="0.7 0.23 0.11" rpy="0 0 0" />
+  </joint>
+  <link name="lamp_right">
+    <inertial>
+      <mass value="0.12" />
+      <inertia ixx="0.001" iyy="0.001" izz="0.001" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="lamp_right_mount" type="fixed">
+    <parent link="base_link" />
+    <child link="lamp_right" />
+    <origin xyz="0.7 -0.23 0.11" rpy="0 0 0" />
+  </joint>
+  <link name="drill_carriage">
+    <inertial>
+      <mass value="1.8" />
+      <inertia ixx="0.05" iyy="0.05" izz="0.02" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="guide_rails">
+      <origin xyz="0 0 0.22" rpy="0 0 0" />
+      <geometry>
+        <box size="0.12 0.19 0.45" />
+      </geometry>
+      <material name="guide_rails_mat">
+        <color rgba="0.6 0.65 0.69 1" />
+      </material>
+    </visual>
+    <visual name="motor">
+      <origin xyz="0 0 0.24" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.085" length="0.15" />
+      </geometry>
+      <material name="motor_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="front_left_suspension">
+    <inertial>
+      <mass value="0.65" />
+      <inertia ixx="0.007" iyy="0.007" izz="0.007" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="damper">
+      <origin xyz="0 0 .14" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.045" length="0.35" />
+      </geometry>
+      <material name="damper_color">
+        <color rgba="0.55 0.60 0.65 1" />
+      </material>
+    </visual>
+    <visual name="lower_mount">
+      <origin xyz="0 0 .02" rpy="0 0 0" />
+      <geometry>
+        <box size=".12 .16 .08" />
+      </geometry>
+      <material name="lower_mount_color">
+        <color rgba="0.18 0.23 0.29 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_0">
+      <origin xyz="0.04 0.0 0.06" rpy="0 0 1.5707963267948966" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_0_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_1">
+      <origin xyz="0.020000000000000004 0.034641016151377546 0.077" rpy="0 0 2.617993877991494" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_1_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_2">
+      <origin xyz="-0.01999999999999999 0.034641016151377546 0.094" rpy="0 0 3.665191429188092" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_2_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_3">
+      <origin xyz="-0.04 4.898587196589413e-18 0.111" rpy="0 0 4.71238898038469" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_3_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_4">
+      <origin xyz="-0.020000000000000018 -0.03464101615137754 0.128" rpy="0 0 5.759586531581287" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_4_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_5">
+      <origin xyz="0.020000000000000004 -0.034641016151377546 0.14500000000000002" rpy="0 0 6.806784082777885" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_5_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_6">
+      <origin xyz="0.04 -9.797174393178826e-18 0.162" rpy="0 0 7.853981633974483" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_6_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_7">
+      <origin xyz="0.02000000000000002 0.03464101615137754 0.179" rpy="0 0 8.901179185171081" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_7_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_8">
+      <origin xyz="-0.01999999999999997 0.03464101615137757 0.196" rpy="0 0 9.948376736367678" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_8_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_9">
+      <origin xyz="-0.04 1.4695761589768237e-17 0.21300000000000002" rpy="0 0 10.995574287564276" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_9_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_10">
+      <origin xyz="-0.019999999999999993 -0.034641016151377546 0.23" rpy="0 0 12.042771838760874" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_10_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_11">
+      <origin xyz="0.019999999999999966 -0.03464101615137757 0.247" rpy="0 0 13.08996938995747" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_11_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_12">
+      <origin xyz="0.04 -1.959434878635765e-17 0.264" rpy="0 0 14.137166941154069" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_12_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_13">
+      <origin xyz="0.019999999999999997 0.034641016151377546 0.281" rpy="0 0 15.184364492350667" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_13_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_14">
+      <origin xyz="-0.01999999999999996 0.034641016151377574 0.29800000000000004" rpy="0 0 16.231562043547264" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_14_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="front_left_suspension_joint" type="prismatic">
+    <parent link="base_link" />
+    <child link="front_left_suspension" />
+    <origin xyz="0.51 0.64 -0.17" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.1" upper="0.16" effort="180" velocity="0.65" />
+  </joint>
+  <link name="rear_left_suspension">
+    <inertial>
+      <mass value="0.65" />
+      <inertia ixx="0.007" iyy="0.007" izz="0.007" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="damper">
+      <origin xyz="0 0 .14" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.045" length="0.35" />
+      </geometry>
+      <material name="damper_color">
+        <color rgba="0.55 0.60 0.65 1" />
+      </material>
+    </visual>
+    <visual name="lower_mount">
+      <origin xyz="0 0 .02" rpy="0 0 0" />
+      <geometry>
+        <box size=".12 .16 .08" />
+      </geometry>
+      <material name="lower_mount_color">
+        <color rgba="0.18 0.23 0.29 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_0">
+      <origin xyz="0.04 0.0 0.06" rpy="0 0 1.5707963267948966" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_0_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_1">
+      <origin xyz="0.020000000000000004 0.034641016151377546 0.077" rpy="0 0 2.617993877991494" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_1_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_2">
+      <origin xyz="-0.01999999999999999 0.034641016151377546 0.094" rpy="0 0 3.665191429188092" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_2_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_3">
+      <origin xyz="-0.04 4.898587196589413e-18 0.111" rpy="0 0 4.71238898038469" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_3_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_4">
+      <origin xyz="-0.020000000000000018 -0.03464101615137754 0.128" rpy="0 0 5.759586531581287" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_4_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_5">
+      <origin xyz="0.020000000000000004 -0.034641016151377546 0.14500000000000002" rpy="0 0 6.806784082777885" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_5_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_6">
+      <origin xyz="0.04 -9.797174393178826e-18 0.162" rpy="0 0 7.853981633974483" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_6_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_7">
+      <origin xyz="0.02000000000000002 0.03464101615137754 0.179" rpy="0 0 8.901179185171081" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_7_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_8">
+      <origin xyz="-0.01999999999999997 0.03464101615137757 0.196" rpy="0 0 9.948376736367678" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_8_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_9">
+      <origin xyz="-0.04 1.4695761589768237e-17 0.21300000000000002" rpy="0 0 10.995574287564276" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_9_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_10">
+      <origin xyz="-0.019999999999999993 -0.034641016151377546 0.23" rpy="0 0 12.042771838760874" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_10_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_11">
+      <origin xyz="0.019999999999999966 -0.03464101615137757 0.247" rpy="0 0 13.08996938995747" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_11_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_12">
+      <origin xyz="0.04 -1.959434878635765e-17 0.264" rpy="0 0 14.137166941154069" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_12_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_13">
+      <origin xyz="0.019999999999999997 0.034641016151377546 0.281" rpy="0 0 15.184364492350667" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_13_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_14">
+      <origin xyz="-0.01999999999999996 0.034641016151377574 0.29800000000000004" rpy="0 0 16.231562043547264" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_14_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="rear_left_suspension_joint" type="prismatic">
+    <parent link="base_link" />
+    <child link="rear_left_suspension" />
+    <origin xyz="-0.51 0.64 -0.17" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.1" upper="0.16" effort="180" velocity="0.65" />
+  </joint>
+  <link name="front_right_suspension">
+    <inertial>
+      <mass value="0.65" />
+      <inertia ixx="0.007" iyy="0.007" izz="0.007" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="damper">
+      <origin xyz="0 0 .14" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.045" length="0.35" />
+      </geometry>
+      <material name="damper_color">
+        <color rgba="0.55 0.60 0.65 1" />
+      </material>
+    </visual>
+    <visual name="lower_mount">
+      <origin xyz="0 0 .02" rpy="0 0 0" />
+      <geometry>
+        <box size=".12 .16 .08" />
+      </geometry>
+      <material name="lower_mount_color">
+        <color rgba="0.18 0.23 0.29 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_0">
+      <origin xyz="0.04 0.0 0.06" rpy="0 0 1.5707963267948966" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_0_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_1">
+      <origin xyz="0.020000000000000004 0.034641016151377546 0.077" rpy="0 0 2.617993877991494" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_1_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_2">
+      <origin xyz="-0.01999999999999999 0.034641016151377546 0.094" rpy="0 0 3.665191429188092" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_2_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_3">
+      <origin xyz="-0.04 4.898587196589413e-18 0.111" rpy="0 0 4.71238898038469" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_3_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_4">
+      <origin xyz="-0.020000000000000018 -0.03464101615137754 0.128" rpy="0 0 5.759586531581287" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_4_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_5">
+      <origin xyz="0.020000000000000004 -0.034641016151377546 0.14500000000000002" rpy="0 0 6.806784082777885" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_5_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_6">
+      <origin xyz="0.04 -9.797174393178826e-18 0.162" rpy="0 0 7.853981633974483" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_6_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_7">
+      <origin xyz="0.02000000000000002 0.03464101615137754 0.179" rpy="0 0 8.901179185171081" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_7_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_8">
+      <origin xyz="-0.01999999999999997 0.03464101615137757 0.196" rpy="0 0 9.948376736367678" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_8_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_9">
+      <origin xyz="-0.04 1.4695761589768237e-17 0.21300000000000002" rpy="0 0 10.995574287564276" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_9_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_10">
+      <origin xyz="-0.019999999999999993 -0.034641016151377546 0.23" rpy="0 0 12.042771838760874" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_10_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_11">
+      <origin xyz="0.019999999999999966 -0.03464101615137757 0.247" rpy="0 0 13.08996938995747" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_11_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_12">
+      <origin xyz="0.04 -1.959434878635765e-17 0.264" rpy="0 0 14.137166941154069" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_12_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_13">
+      <origin xyz="0.019999999999999997 0.034641016151377546 0.281" rpy="0 0 15.184364492350667" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_13_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_14">
+      <origin xyz="-0.01999999999999996 0.034641016151377574 0.29800000000000004" rpy="0 0 16.231562043547264" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_14_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="front_right_suspension_joint" type="prismatic">
+    <parent link="base_link" />
+    <child link="front_right_suspension" />
+    <origin xyz="0.51 -0.64 -0.17" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.1" upper="0.16" effort="180" velocity="0.65" />
+  </joint>
+  <link name="rear_right_suspension">
+    <inertial>
+      <mass value="0.65" />
+      <inertia ixx="0.007" iyy="0.007" izz="0.007" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="damper">
+      <origin xyz="0 0 .14" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.045" length="0.35" />
+      </geometry>
+      <material name="damper_color">
+        <color rgba="0.55 0.60 0.65 1" />
+      </material>
+    </visual>
+    <visual name="lower_mount">
+      <origin xyz="0 0 .02" rpy="0 0 0" />
+      <geometry>
+        <box size=".12 .16 .08" />
+      </geometry>
+      <material name="lower_mount_color">
+        <color rgba="0.18 0.23 0.29 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_0">
+      <origin xyz="0.04 0.0 0.06" rpy="0 0 1.5707963267948966" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_0_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_1">
+      <origin xyz="0.020000000000000004 0.034641016151377546 0.077" rpy="0 0 2.617993877991494" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_1_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_2">
+      <origin xyz="-0.01999999999999999 0.034641016151377546 0.094" rpy="0 0 3.665191429188092" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_2_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_3">
+      <origin xyz="-0.04 4.898587196589413e-18 0.111" rpy="0 0 4.71238898038469" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_3_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_4">
+      <origin xyz="-0.020000000000000018 -0.03464101615137754 0.128" rpy="0 0 5.759586531581287" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_4_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_5">
+      <origin xyz="0.020000000000000004 -0.034641016151377546 0.14500000000000002" rpy="0 0 6.806784082777885" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_5_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_6">
+      <origin xyz="0.04 -9.797174393178826e-18 0.162" rpy="0 0 7.853981633974483" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_6_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_7">
+      <origin xyz="0.02000000000000002 0.03464101615137754 0.179" rpy="0 0 8.901179185171081" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_7_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_8">
+      <origin xyz="-0.01999999999999997 0.03464101615137757 0.196" rpy="0 0 9.948376736367678" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_8_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_9">
+      <origin xyz="-0.04 1.4695761589768237e-17 0.21300000000000002" rpy="0 0 10.995574287564276" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_9_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_10">
+      <origin xyz="-0.019999999999999993 -0.034641016151377546 0.23" rpy="0 0 12.042771838760874" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_10_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_11">
+      <origin xyz="0.019999999999999966 -0.03464101615137757 0.247" rpy="0 0 13.08996938995747" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_11_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_12">
+      <origin xyz="0.04 -1.959434878635765e-17 0.264" rpy="0 0 14.137166941154069" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_12_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_13">
+      <origin xyz="0.019999999999999997 0.034641016151377546 0.281" rpy="0 0 15.184364492350667" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_13_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+    <visual name="spring_coil_14">
+      <origin xyz="-0.01999999999999996 0.034641016151377574 0.29800000000000004" rpy="0 0 16.231562043547264" />
+      <geometry>
+        <box size=".10 .025 .018" />
+      </geometry>
+      <material name="spring_coil_14_color">
+        <color rgba="0.82 0.64 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="rear_right_suspension_joint" type="prismatic">
+    <parent link="base_link" />
+    <child link="rear_right_suspension" />
+    <origin xyz="-0.51 -0.64 -0.17" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.1" upper="0.16" effort="180" velocity="0.65" />
+  </joint>
+  <link name="drill_bit">
+    <inertial>
+      <mass value="0.55" />
+      <inertia ixx="0.012" iyy="0.012" izz="0.002" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="auger_shaft">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.036" length="0.48" />
+      </geometry>
+      <material name="auger_shaft_color">
+        <color rgba="0.66 0.69 0.71 1" />
+      </material>
+    </visual>
+    <visual name="tip">
+      <origin xyz="0 0 -.27" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.057" length="0.07" />
+      </geometry>
+      <material name="tip_color">
+        <color rgba="0.3 0.34 0.38 1" />
+      </material>
+    </visual>
+    <visual name="flight_0">
+      <origin xyz="0.035 0.0 -0.22" rpy="0 .22 0.0" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_0_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_1">
+      <origin xyz="0.029443873649091346 0.018922428610945917 -0.21" rpy="0 .22 0.5711986642890533" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_1_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_2">
+      <origin xyz="0.014539525455066026 0.03183711983740815 -0.2" rpy="0 .22 1.1423973285781066" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_2_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_3">
+      <origin xyz="-0.004981019339564976 0.03464375046583265 -0.19" rpy="0 .22 1.7135959928671598" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_3_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_4">
+      <origin xyz="-0.022920125688084977 0.02645123510239904 -0.18" rpy="0 .22 2.284794657156213" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_4_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_5">
+      <origin xyz="-0.03358225407650741 0.009860639489450039 -0.16999999999999998" rpy="0 .22 2.8559933214452666" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_5_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_6">
+      <origin xyz="-0.03358225407650742 -0.00986063948945003 -0.16" rpy="0 .22 3.4271919857343196" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_6_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_7">
+      <origin xyz="-0.022920125688084984 -0.026451235102399037 -0.15" rpy="0 .22 3.998390650023373" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_7_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_8">
+      <origin xyz="-0.0049810193395649835 -0.034643750465832644 -0.14" rpy="0 .22 4.569589314312426" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_8_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_9">
+      <origin xyz="0.014539525455066014 -0.031837119837408154 -0.13" rpy="0 .22 5.140787978601479" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_9_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_10">
+      <origin xyz="0.029443873649091346 -0.018922428610945913 -0.12" rpy="0 .22 5.711986642890533" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_10_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_11">
+      <origin xyz="0.035 -3.965877228353586e-17 -0.11" rpy="0 .22 6.283185307179585" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_11_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_12">
+      <origin xyz="0.029443873649091356 0.0189224286109459 -0.1" rpy="0 .22 6.854383971468639" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_12_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_13">
+      <origin xyz="0.01453952545506603 0.03183711983740815 -0.09" rpy="0 .22 7.425582635757693" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_13_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_14">
+      <origin xyz="-0.004981019339564967 0.03464375046583265 -0.07999999999999999" rpy="0 .22 7.996781300046746" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_14_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_15">
+      <origin xyz="-0.02292012568808494 0.026451235102399082 -0.07" rpy="0 .22 8.567979964335798" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_15_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_16">
+      <origin xyz="-0.03358225407650741 0.009860639489450047 -0.06" rpy="0 .22 9.139178628624853" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_16_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_17">
+      <origin xyz="-0.03358225407650742 -0.009860639489450021 -0.04999999999999999" rpy="0 .22 9.710377292913906" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_17_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_18">
+      <origin xyz="-0.022920125688085005 -0.026451235102399023 -0.04000000000000001" rpy="0 .22 10.281575957202959" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_18_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_19">
+      <origin xyz="-0.004981019339565023 -0.034643750465832644 -0.03" rpy="0 .22 10.852774621492012" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_19_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_20">
+      <origin xyz="0.014539525455066033 -0.03183711983740815 -0.01999999999999999" rpy="0 .22 11.423973285781067" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_20_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_21">
+      <origin xyz="0.029443873649091342 -0.01892242861094592 -0.010000000000000009" rpy="0 .22 11.99517195007012" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_21_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_22">
+      <origin xyz="0.035 -7.931754456707172e-17 0.0" rpy="0 .22 12.56637061435917" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_22_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_23">
+      <origin xyz="0.02944387364909136 0.018922428610945893 0.010000000000000009" rpy="0 .22 13.137569278648225" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_23_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_24">
+      <origin xyz="0.014539525455066064 0.031837119837408126 0.01999999999999999" rpy="0 .22 13.708767942937278" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_24_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_25">
+      <origin xyz="-0.0049810193395649896 0.034643750465832644 0.03" rpy="0 .22 14.279966607226333" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_25_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_26">
+      <origin xyz="-0.022920125688084977 0.026451235102399044 0.04000000000000001" rpy="0 .22 14.851165271515386" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_26_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_27">
+      <origin xyz="-0.03358225407650741 0.009860639489450054 0.05000000000000002" rpy="0 .22 15.422363935804439" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_27_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_28">
+      <origin xyz="-0.03358225407650742 -0.009860639489450014 0.060000000000000026" rpy="0 .22 15.993562600093492" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_28_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_29">
+      <origin xyz="-0.02292012568808496 -0.026451235102399058 0.06999999999999998" rpy="0 .22 16.564761264382547" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_29_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_30">
+      <origin xyz="-0.004981019339565093 -0.03464375046583263 0.07999999999999999" rpy="0 .22 17.135959928671596" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_30_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_31">
+      <origin xyz="0.014539525455066024 -0.03183711983740815 0.09" rpy="0 .22 17.707158592960653" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_31_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_32">
+      <origin xyz="0.02944387364909134 -0.018922428610945927 0.1" rpy="0 .22 18.278357257249706" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_32_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_33">
+      <origin xyz="0.035 -2.571758278209442e-17 0.11000000000000001" rpy="0 .22 18.84955592153876" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_33_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_34">
+      <origin xyz="0.029443873649091363 0.018922428610945886 0.12000000000000002" rpy="0 .22 19.42075458582781" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_34_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_35">
+      <origin xyz="0.014539525455066071 0.031837119837408126 0.13000000000000003" rpy="0 .22 19.991953250116865" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_35_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_36">
+      <origin xyz="-0.004981019339564919 0.03464375046583266 0.13999999999999999" rpy="0 .22 20.563151914405918" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_36_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_37">
+      <origin xyz="-0.022920125688085016 0.02645123510239901 0.15" rpy="0 .22 21.134350578694974" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_37_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_38">
+      <origin xyz="-0.03358225407650739 0.009860639489450124 0.16" rpy="0 .22 21.705549242984024" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_38_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_39">
+      <origin xyz="-0.03358225407650744 -0.009860639489449947 0.17" rpy="0 .22 22.276747907273077" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_39_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_40">
+      <origin xyz="-0.02292012568808497 -0.026451235102399055 0.18000000000000002" rpy="0 .22 22.847946571562133" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_40_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_41">
+      <origin xyz="-0.004981019339565102 -0.03464375046583263 0.19000000000000003" rpy="0 .22 23.419145235851182" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_41_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_42">
+      <origin xyz="0.014539525455066017 -0.03183711983740815 0.19999999999999998" rpy="0 .22 23.99034390014024" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_42_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+    <visual name="flight_43">
+      <origin xyz="0.02944387364909133 -0.018922428610945934 0.21" rpy="0 .22 24.561542564429292" />
+      <geometry>
+        <box size=".115 .032 .018" />
+      </geometry>
+      <material name="flight_43_color">
+        <color rgba="0.77 0.71 0.53 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="drill_feed_joint" type="prismatic">
+    <parent link="base_link" />
+    <child link="drill_carriage" />
+    <origin xyz=".52 0 .18" rpy="0 0 0" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="0.52" effort="120" velocity="0.16" />
+  </joint>
+  <joint name="drill_spin_joint" type="continuous">
+    <parent link="drill_carriage" />
+    <child link="drill_bit" />
+    <origin xyz="0 0 -.12" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+  </joint>
+</robot>
