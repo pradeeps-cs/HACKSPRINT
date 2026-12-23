@@ -1,0 +1,17 @@
+{
+  "real_images": 80,
+  "counts_by_agency": {
+    "NASA": 50,
+    "ISRO": 20,
+    "ESA": 5,
+    "JAXA": 5
+  },
+  "counts_by_image_type": {
+    "surface_photo": 42,
+    "orbital_image": 27,
+    "processed_surface_image": 9,
+    "science_figure": 2
+  },
+  "synthetic_samples": 7200,
+  "synthetic_depth_png_images": 2400
+}

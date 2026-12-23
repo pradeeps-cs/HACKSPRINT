@@ -1,120 +1,58 @@
-# LunaBot
+# LUNA BOT
 
-LunaBot is a software prototype for a lunar polar prospecting rover. It
-combines a Gazebo simulation, ROS 2 packages, terrain perception, navigation,
-mission control, and explainable sampling workflows.
+## Problem Statement
 
-> This repository is a research and engineering prototype. It is not
-> flight-qualified hardware and does not prove water or volatile detection.
+Lunar south-pole exploration teams need to guide a rover across uneven, poorly lit terrain and choose a place where it can stop and drill for a subsurface sample. From a forward camera, an operator may see a rock but struggle to judge its distance or tell whether there is enough room to pass. Even when the rover reaches its waypoint, the ground under the drill may be too steep for sampling. These decisions are linked: the rover needs a clear route, a suitable stopping point, and a way for the operator to monitor the drill and retract it if needed.
 
-## Repository layout
+Our team needs a repeatable way to test this drive-to-sample sequence before building the physical rover. LUNA BOT uses a simulated lunar south-pole environment to test how the rover responds when a planned route is blocked and how it transitions from driving to sampling once it reaches a suitable site.
 
-```text
-simulation/
-  gazebosim/
-    LUNA_BOT_Rover/       Rover SDF/URDF, sensors and ROS-Gazebo bridge
-    LUNA_Mission_Control/ Mission supervisor, navigation and dashboard
-    LUNA_AI/              NumPy AI model APIs and synthetic baseline weights
-    luna_south_pole_world/ Synthetic terrain package and Gazebo worlds
-    run.sh                Start the complete isolated simulation
+## Description
 
-datasets/
-  rover_subsystems/     Official JAXA reference images, labels and classifier
+LUNA BOT is a student rover prototype with a LUPEX-inspired mechanical design and a Gazebo simulation. A web dashboard lets the operator drive manually, select a waypoint, view the front camera and LiDAR, and start or cancel a center-mounted drill cycle. ROS 2 carries sensor readings and commands between Gazebo, the mission controller and the dashboard.
 
-docs/
-  ALGORITHMS.md
-  README.md
-  RESEARCH_AND_DATA.md
-  ROVER_SUBSYSTEMS.md
-```
+The mission controller uses simulated odometry for rover position and A* to plan a route on a pre-generated terrain grid. LiDAR returns can update the obstacle layer so the planner can find an alternative route. The drilling sequence checks site eligibility and whether the rover has settled before commanding feed and spindle motion. The terrain and sample readings are synthetic. Offline checks cover planning, dashboard behavior and mock drill/retract logic. Live Gazebo validation and physical drilling tests are pending.
 
-The Gazebo stack is the complete local demonstration and the recommended
-starting point for rover-building work.
+## Key Features
 
-For the collected data inventory, AI training workflow, simulation navigation
-behavior and public research links, see
-[docs/RESEARCH_AND_DATA.md](docs/RESEARCH_AND_DATA.md).
+- Manual driving and waypoint selection from the dashboard.
+- Front RGB camera and LiDAR views that can be displayed together while driving.
+- A* route planning with obstacle clearance and replanning when an obstacle blocks the route.
+- Region-based sampling mode that selects the next eligible site.
+- Center-mounted simulated drill with feed, spindle speed and stage displays, plus a cancel/retract control.
+- Low-sun and dark simulation modes for checking operator visibility.
 
-For the rover subsystem architecture, official reference images, component
-roles and current simulation mapping, see
-[docs/ROVER_SUBSYSTEMS.md](docs/ROVER_SUBSYSTEMS.md).
+## Technologies Used
 
-The proof-of-concept labeled classifier is in
-[datasets/rover_subsystems](datasets/rover_subsystems/README.md). It is
-trained from official JAXA reference renders, not live lunar sensor data.
+- **Simulation and robot models** — Gazebo Harmonic, SDF and URDF.
+- **Robot communication** — ROS 2 Humble, `ros_gz_bridge` and `rosbridge_suite`.
+- **Navigation and controls** — Python 3 and NumPy.
+- **Dashboard** — HTML, CSS and JavaScript, with WebSocket commands and HTTP sensor feeds.
 
-## Start the Gazebo simulation
+## Tools Used
 
-The full stack targets Ubuntu with ROS 2 Humble, Gazebo Harmonic,
-`ros_gz`, `rosbridge_suite`, NumPy and standard ROS 2 message packages.
+- Git and GitHub for version control and distribution.
+- FreeCAD for mechanical assembly inspection and STEP verification.
+- Playwright and Chromium for offline dashboard testing.
 
-```bash
-cd simulation/gazebosim
-bash run.sh low_sun
-```
+## Team Members
 
-Use `bash run.sh dark` for the dark-world variant. Open
-`http://127.0.0.1:8080` on the simulation computer.
+| Name | Roll number | Department | Role and actual contribution |
+| --- | --- | --- | --- |
+| Pending team confirmation | Pending | Pending | Add one row per team member and identify the team leader. |
 
-The run script starts one isolated Gazebo partition, ROS domain, bridge,
-mission supervisor and dashboard. Press `Ctrl+C` in the launch terminal to
-stop the complete session.
+**Team ID** — Pending confirmation  
+**Faculty mentor** — Pending confirmation
 
-## AI model layer
+## How to Run
 
-The `LUNA_AI` package provides ROS-independent NumPy inference:
+The simulation package targets Ubuntu 22.04 with ROS 2 Humble, Gazebo Harmonic, a compatible Humble-to-Harmonic `ros_gz_bridge`, `robot_state_publisher`, `rosbridge_suite`, Python NumPy and Pillow.
 
-- `DepthTerrainHazardModel`: advisory terrain classification from depth
-  images.
-- `MissionSiteRanker`: ranking API for candidate regolith sampling sites.
-- `SystemHealthModel`: operational-health API for power, thermal,
-  communications and navigation margins.
+1. Extract `LUNA_LUPEX_Gazebo_Complete.zip` and open a terminal in the extracted folder that contains `launch.sh`.
+2. Start Gazebo, the ROS bridges, the mission controller and the dashboard with one command.
 
-Run its tests:
+   ```bash
+   bash launch.sh low_sun
+   ```
 
-```bash
-cd simulation/gazebosim/LUNA_AI
-python3 test_models.py
-```
-
-The included weights are deterministic synthetic baselines. They are not
-trained from real lunar measurements and must not be interpreted as evidence
-of water or ice.
-
-## What is implemented
-
-- Synthetic 100 m × 100 m lunar-polar terrain.
-- Rover SDF/URDF with wheels, suspension, drill, depth camera, LiDAR, IMU,
-  odometry and ROS-Gazebo bridge configuration.
-- Manual, waypoint-navigation and region-sampling mission modes.
-- LiDAR/reference-terrain navigation and persistent-obstacle checks.
-- Advisory depth-camera AI terrain reporting.
-- Synthetic drill, sample-report and suspension-feedback demonstration.
-- NumPy-only AI APIs and deterministic synthetic baseline weights.
-
-## What is not implemented
-
-- A real GPR sensor or subsurface-processing pipeline.
-- A physical drill, sample handling or volatile-analysis instrument.
-- Real power, thermal or communications hardware interfaces.
-- A real lunar terrain dataset or trained production AI weights.
-- Flight-qualified safety, thermal, radiation, dust or vacuum behavior.
-- Full end-to-end hardware integration.
-
-## Validation status
-
-The repository includes offline Python, navigation and syntax tests. Live
-Gazebo, ROS, graphics, contact-physics, wheel traction and lunar-environment
-behavior require testing on a compatible Linux machine.
-
-The synthetic terrain, sample values and AI weights are demonstration data.
-Use them for software integration and UI testing only.
-
-## Project guidance
-
-- Keep safety and motion decisions in the mission supervisor or an
-  independent safety layer.
-- Treat AI outputs as advisory until validated on real labeled data.
-- Keep generated assets, caches, logs and sample data out of Git.
-- Use the Gazebo simulation as the integration target before hardware work.
-- Do not expose the local ROS bridge or dashboard to an untrusted network.
+3. When the launcher prints the dashboard address, open <http://127.0.0.1:8080> on the simulation computer. Use **Manual** to drive, **Map** to choose a waypoint, and **Both** to display the camera and LiDAR feeds.
+4. Use `bash launch.sh dark` to start a session in the dark world. Press **Ctrl+C** in the launch terminal to stop the session.

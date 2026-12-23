@@ -1,0 +1,156 @@
+{
+  "seed": 20261223,
+  "provenance": "Generated synthetic examples; rule labels authored for this package; not original repository data.",
+  "repository_commit": "d76c93eb12740388949b05881e24f3c8fe01e78a",
+  "splits": {
+    "train": 1800,
+    "validation": 300,
+    "test": 300
+  },
+  "models": {
+    "depth_terrain_hazard": {
+      "features": [
+        "valid_depth_fraction",
+        "mean_depth_m",
+        "depth_std_m",
+        "center_median_depth_m",
+        "median_depth_gradient_m_per_pixel",
+        "median_local_roughness_m",
+        "near_depth_fraction",
+        "invalid_depth_fraction"
+      ],
+      "label_counts": {
+        "train": {
+          "CAUTION": 416,
+          "CLEAR": 606,
+          "HAZARD": 778
+        },
+        "validation": {
+          "CAUTION": 71,
+          "CLEAR": 99,
+          "HAZARD": 130
+        },
+        "test": {
+          "CAUTION": 64,
+          "CLEAR": 103,
+          "HAZARD": 133
+        }
+      },
+      "training_normalization": {
+        "mean": [
+          0.8762282975390554,
+          5.284748557806015,
+          0.858803874084519,
+          4.745609869178798,
+          0.19950096583200824,
+          0.11441156522267394,
+          0.05473272585992365,
+          0.12377170143138048
+        ],
+        "scale": [
+          0.24672367250595226,
+          1.4980982715356852,
+          0.7597374490299128,
+          2.2449743210136734,
+          0.2856564336568122,
+          0.17845975928509816,
+          0.11867767194236713,
+          0.24672367295274056
+        ],
+        "note": "Fit only on training inputs. Use for new MLPs; not original saved model normalization."
+      }
+    },
+    "mission_site_ranker": {
+      "features": [
+        "science_value",
+        "distance_cost",
+        "terrain_risk",
+        "slope_risk",
+        "thermal_margin",
+        "battery_reserve",
+        "communications_margin",
+        "uncertainty"
+      ],
+      "label_counts": {
+        "train": {
+          "PREFERRED": 730,
+          "REVIEW": 1070
+        },
+        "validation": {
+          "PREFERRED": 117,
+          "REVIEW": 183
+        },
+        "test": {
+          "PREFERRED": 115,
+          "REVIEW": 185
+        }
+      },
+      "training_normalization": {
+        "mean": [
+          0.6125726238459498,
+          0.37557412329304496,
+          0.38126526984421716,
+          0.3803159760663079,
+          0.6159566647883589,
+          0.6170508896402963,
+          0.6091794951553715,
+          0.3923907136215146
+        ],
+        "scale": [
+          0.28183294177296087,
+          0.2888627798164672,
+          0.28629806021153,
+          0.2881886817159364,
+          0.28390454442964114,
+          0.28454842049061296,
+          0.29179671566287324,
+          0.2939253121103616
+        ],
+        "note": "Fit only on training inputs. Use for new MLPs; not original saved model normalization."
+      }
+    },
+    "system_health": {
+      "features": [
+        "battery_margin",
+        "thermal_margin",
+        "communication_margin",
+        "localization_quality",
+        "sensor_freshness",
+        "tilt_risk"
+      ],
+      "label_counts": {
+        "train": {
+          "REVIEW": 862,
+          "SAFE": 938
+        },
+        "validation": {
+          "REVIEW": 148,
+          "SAFE": 152
+        },
+        "test": {
+          "REVIEW": 145,
+          "SAFE": 155
+        }
+      },
+      "training_normalization": {
+        "mean": [
+          0.6748350660189943,
+          0.6818707357326316,
+          0.6801566700956189,
+          0.6787910888497977,
+          0.674205914197546,
+          0.32617038877077803
+        ],
+        "scale": [
+          0.2749772715174272,
+          0.26973684303441897,
+          0.2746890796488109,
+          0.274346399897021,
+          0.27595034266757457,
+          0.27301318140981334
+        ],
+        "note": "Fit only on training inputs. Use for new MLPs; not original saved model normalization."
+      }
+    }
+  }
+}

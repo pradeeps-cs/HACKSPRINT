@@ -1,0 +1,5505 @@
+{
+  "parts": {
+    "rail_1400": {
+      "label": "45 mm T-slot extrusion, 1400 mm",
+      "file": "parts/rail_1400.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "cross_800": {
+      "label": "45 mm T-slot extrusion, 800 mm",
+      "file": "parts/cross_800.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "upright_145": {
+      "label": "45 mm T-slot extrusion, 145 mm",
+      "file": "parts/upright_145.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "mast_760": {
+      "label": "45 mm T-slot extrusion, 760 mm",
+      "file": "parts/mast_760.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "deck": {
+      "label": "Deck plate with central drill bay",
+      "file": "parts/deck.step",
+      "material": "steel",
+      "solids": 1
+    },
+    "gusset": {
+      "label": "Frame gusset with two mounting holes",
+      "file": "parts/gusset.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "bolt_m8": {
+      "label": "M8 socket-head fastener envelope",
+      "file": "parts/bolt_m8.step",
+      "material": "dark metal",
+      "solids": 2
+    },
+    "leg_upper_link": {
+      "label": "Upper articulated leg plate",
+      "file": "parts/leg_upper_link.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "leg_lower_link": {
+      "label": "Lower articulated leg plate",
+      "file": "parts/leg_lower_link.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "leg_pivot_pin": {
+      "label": "Through-pin for the leg articulation",
+      "file": "parts/leg_pivot_pin.step",
+      "material": "steel",
+      "solids": 1
+    },
+    "leg_pivot_washer": {
+      "label": "Leg pivot thrust washer",
+      "file": "parts/leg_pivot_washer.step",
+      "material": "dark metal",
+      "solids": 1
+    },
+    "coilover_body": {
+      "label": "Suspension damper barrel",
+      "file": "parts/coilover_body.step",
+      "material": "steel",
+      "solids": 1
+    },
+    "coilover_rod": {
+      "label": "Suspension damper polished piston rod",
+      "file": "parts/coilover_rod.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "coilover_spring": {
+      "label": "Suspension coil spring",
+      "file": "parts/coilover_spring.step",
+      "material": "orange",
+      "solids": 1
+    },
+    "actuator_barrel": {
+      "label": "Leg positioning actuator body",
+      "file": "parts/actuator_barrel.step",
+      "material": "housing",
+      "solids": 1
+    },
+    "actuator_rod": {
+      "label": "Leg positioning actuator pushrod",
+      "file": "parts/actuator_rod.step",
+      "material": "steel",
+      "solids": 1
+    },
+    "leg_eye": {
+      "label": "Shock or actuator clevis end",
+      "file": "parts/leg_eye.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "leg_frame_tab": {
+      "label": "Reinforced frame pivot lug",
+      "file": "parts/leg_frame_tab.step",
+      "material": "steel",
+      "solids": 1
+    },
+    "pivot_collar": {
+      "label": "Outrigger clevis pivot collar",
+      "file": "parts/pivot_collar.step",
+      "material": "steel",
+      "solids": 1
+    },
+    "belt": {
+      "label": "Triangular continuous belt with raised tread bars",
+      "file": "parts/belt.step",
+      "material": "rubber",
+      "solids": 1
+    },
+    "cheek": {
+      "label": "Triangular bearing cheek plate with relief holes",
+      "file": "parts/cheek.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "road_roller": {
+      "label": "Road roller with axle bore",
+      "file": "parts/road_roller.step",
+      "material": "dark metal",
+      "solids": 1
+    },
+    "roller_hub": {
+      "label": "Machined roller hub collar",
+      "file": "parts/roller_hub.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "axle": {
+      "label": "12 mm through axle",
+      "file": "parts/axle.step",
+      "material": "steel",
+      "solids": 1
+    },
+    "axle_retainer": {
+      "label": "Hex axle retainer",
+      "file": "parts/axle_retainer.step",
+      "material": "dark metal",
+      "solids": 1
+    },
+    "drive_sprocket": {
+      "label": "18-tooth upper drive sprocket envelope",
+      "file": "parts/drive_sprocket.step",
+      "material": "steel",
+      "solids": 1
+    },
+    "drive_motor": {
+      "label": "Drive geared motor envelope",
+      "file": "parts/drive_motor.step",
+      "material": "housing",
+      "solids": 1
+    },
+    "motor_flange": {
+      "label": "Drive motor gearhead and mounting flange",
+      "file": "parts/motor_flange.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "encoder": {
+      "label": "Drive encoder cap",
+      "file": "parts/encoder.step",
+      "material": "dark metal",
+      "solids": 1
+    },
+    "timing_pulley": {
+      "label": "Upper and lower timing pulley envelope",
+      "file": "parts/timing_pulley.step",
+      "material": "steel",
+      "solids": 1
+    },
+    "timing_belt": {
+      "label": "Secondary synchronous drive belt envelope",
+      "file": "parts/timing_belt.step",
+      "material": "rubber",
+      "solids": 1
+    },
+    "timing_cover": {
+      "label": "Removable timing-belt cover",
+      "file": "parts/timing_cover.step",
+      "material": "dark metal",
+      "solids": 1
+    },
+    "top_motor_riser": {
+      "label": "Top-motor riser with upper and lower shaft bores",
+      "file": "parts/top_motor_riser.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "drive_jackshaft": {
+      "label": "Drive jackshaft extension from top sprocket",
+      "file": "parts/drive_jackshaft.step",
+      "material": "steel",
+      "solids": 1
+    },
+    "motor_output_shaft": {
+      "label": "Top motor output shaft",
+      "file": "parts/motor_output_shaft.step",
+      "material": "steel",
+      "solids": 1
+    },
+    "motor_standoff": {
+      "label": "Timing drive riser spacer",
+      "file": "parts/motor_standoff.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "top_motor_lead": {
+      "label": "Top-drive motor cable loop",
+      "file": "parts/top_motor_lead.step",
+      "material": "orange",
+      "solids": 1
+    },
+    "battery_box": {
+      "label": "Battery enclosure with radiused corners",
+      "file": "parts/battery_box.step",
+      "material": "housing",
+      "solids": 1
+    },
+    "battery_lid": {
+      "label": "Removable battery enclosure lid",
+      "file": "parts/battery_lid.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "controller_box": {
+      "label": "Control electronics enclosure",
+      "file": "parts/controller_box.step",
+      "material": "housing",
+      "solids": 1
+    },
+    "controller_lid": {
+      "label": "Removable controller cover",
+      "file": "parts/controller_lid.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "imu_case": {
+      "label": "IMU enclosure and mount",
+      "file": "parts/imu_case.step",
+      "material": "steel",
+      "solids": 1
+    },
+    "gland": {
+      "label": "M20 style cable gland envelope",
+      "file": "parts/gland.step",
+      "material": "dark metal",
+      "solids": 2
+    },
+    "antenna": {
+      "label": "Radio antenna and base mount",
+      "file": "parts/antenna.step",
+      "material": "housing",
+      "solids": 2
+    },
+    "battery_cable_pair": {
+      "label": "Pair of deck power cables",
+      "file": "parts/battery_cable_pair.step",
+      "material": "orange",
+      "solids": 2
+    },
+    "mast_base": {
+      "label": "Mast base flange with four corner holes",
+      "file": "parts/mast_base.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "lidar_extension": {
+      "label": "Mast extension and two flange shoulders",
+      "file": "parts/lidar_extension.step",
+      "material": "aluminum",
+      "solids": 3
+    },
+    "lidar_glass": {
+      "label": "360 degree LiDAR optical window",
+      "file": "parts/lidar_glass.step",
+      "material": "glass",
+      "solids": 1
+    },
+    "lidar_endcap": {
+      "label": "LiDAR upper/lower end cap",
+      "file": "parts/lidar_endcap.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "camera_bracket": {
+      "label": "Perception crossbar and camera support",
+      "file": "parts/camera_bracket.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "front_camera_case": {
+      "label": "Front stereo depth camera housing",
+      "file": "parts/front_camera_case.step",
+      "material": "housing",
+      "solids": 1
+    },
+    "camera_lens": {
+      "label": "Round optical window and ring",
+      "file": "parts/camera_lens.step",
+      "material": "glass",
+      "solids": 2
+    },
+    "headlight_case": {
+      "label": "Headlight housing with rounded edges",
+      "file": "parts/headlight_case.step",
+      "material": "housing",
+      "solids": 1
+    },
+    "headlight_lens": {
+      "label": "Headlight lens face",
+      "file": "parts/headlight_lens.step",
+      "material": "lens",
+      "solids": 1
+    },
+    "rear_camera_case": {
+      "label": "Rear RGB camera housing",
+      "file": "parts/rear_camera_case.step",
+      "material": "housing",
+      "solids": 1
+    },
+    "tof_case": {
+      "label": "Cliff ToF module and protective bracket",
+      "file": "parts/tof_case.step",
+      "material": "housing",
+      "solids": 1
+    },
+    "tof_window": {
+      "label": "ToF optical window",
+      "file": "parts/tof_window.step",
+      "material": "sensor",
+      "solids": 1
+    },
+    "mast_harness": {
+      "label": "Front mast cable loom",
+      "file": "parts/mast_harness.step",
+      "material": "wiring",
+      "solids": 1
+    },
+    "drill_upright": {
+      "label": "Center drill tower upright, 680 mm",
+      "file": "parts/drill_upright.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "tower_foot": {
+      "label": "Tower floor mounting plate",
+      "file": "parts/tower_foot.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "tower_top": {
+      "label": "Tower bridge with center drive opening",
+      "file": "parts/tower_top.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "linear_guide": {
+      "label": "Hardened linear guide rod",
+      "file": "parts/linear_guide.step",
+      "material": "steel",
+      "solids": 1
+    },
+    "lead_screw": {
+      "label": "Drill feed screw with simplified thread envelope",
+      "file": "parts/lead_screw.step",
+      "material": "steel",
+      "solids": 2
+    },
+    "feed_motor": {
+      "label": "Vertical feed motor envelope",
+      "file": "parts/feed_motor.step",
+      "material": "housing",
+      "solids": 2
+    },
+    "drill_carriage": {
+      "label": "Drill carriage with guide bores",
+      "file": "parts/drill_carriage.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "spindle_motor": {
+      "label": "Drill spindle motor and flange",
+      "file": "parts/spindle_motor.step",
+      "material": "housing",
+      "solids": 3
+    },
+    "drill_chuck": {
+      "label": "Drill chuck and spindle adaptor",
+      "file": "parts/drill_chuck.step",
+      "material": "steel",
+      "solids": 2
+    },
+    "auger_shaft": {
+      "label": "Replaceable auger shaft and pointed cutter",
+      "file": "parts/auger_shaft.step",
+      "material": "steel",
+      "solids": 2
+    },
+    "auger_flight": {
+      "label": "Helical auger flight",
+      "file": "parts/auger_flight.step",
+      "material": "dark metal",
+      "solids": 1
+    },
+    "drill_loom": {
+      "label": "Drill motor harness loop",
+      "file": "parts/drill_loom.step",
+      "material": "wiring",
+      "solids": 1
+    },
+    "sample_collar": {
+      "label": "Annular drill sample intake collar",
+      "file": "parts/sample_collar.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "sample_chute": {
+      "label": "Removable regolith transfer chute",
+      "file": "parts/sample_chute.step",
+      "material": "steel",
+      "solids": 1
+    },
+    "drawer_shell": {
+      "label": "Sample drawer receiver housing",
+      "file": "parts/drawer_shell.step",
+      "material": "housing",
+      "solids": 1
+    },
+    "drawer_front": {
+      "label": "Sample drawer faceplate with grip",
+      "file": "parts/drawer_front.step",
+      "material": "aluminum",
+      "solids": 2
+    },
+    "regolith_cup": {
+      "label": "Removable regolith sample cup",
+      "file": "parts/regolith_cup.step",
+      "material": "steel",
+      "solids": 1
+    },
+    "science_case": {
+      "label": "Sealed science instrument bay envelope",
+      "file": "parts/science_case.step",
+      "material": "housing",
+      "solids": 1
+    },
+    "science_cap": {
+      "label": "Science instrument removable cover",
+      "file": "parts/science_cap.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "science_window": {
+      "label": "Science enclosure inspection port",
+      "file": "parts/science_window.step",
+      "material": "glass",
+      "solids": 2
+    },
+    "thermal_panel": {
+      "label": "Finned passive radiator plate",
+      "file": "parts/thermal_panel.step",
+      "material": "steel",
+      "solids": 1
+    },
+    "thermal_spreader": {
+      "label": "Under-deck equipment heat spreader",
+      "file": "parts/thermal_spreader.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "solar_frame": {
+      "label": "Hinged solar leaf and backsheet",
+      "file": "parts/solar_frame.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "solar_cells": {
+      "label": "Solar leaf photovoltaic cell field",
+      "file": "parts/solar_cells.step",
+      "material": "glass",
+      "solids": 40
+    },
+    "solar_hinge": {
+      "label": "Solar hinge barrel and mounting saddle",
+      "file": "parts/solar_hinge.step",
+      "material": "steel",
+      "solids": 2
+    },
+    "solar_pin": {
+      "label": "Solar deployment hinge pin",
+      "file": "parts/solar_pin.step",
+      "material": "dark metal",
+      "solids": 1
+    },
+    "solar_support": {
+      "label": "Rear-deck solar support stanchion",
+      "file": "parts/solar_support.step",
+      "material": "aluminum",
+      "solids": 1
+    },
+    "solar_latch": {
+      "label": "Solar leaf restraint latch",
+      "file": "parts/solar_latch.step",
+      "material": "dark metal",
+      "solids": 2
+    }
+  },
+  "groups": {
+    "Chassis": [
+      {
+        "code": "rail_1400",
+        "xyz": [
+          0,
+          -422.5,
+          452.5
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "angle": 90,
+        "name": "rail_1400_01"
+      },
+      {
+        "code": "rail_1400",
+        "xyz": [
+          0,
+          422.5,
+          452.5
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "angle": 90,
+        "name": "rail_1400_02"
+      },
+      {
+        "code": "cross_800",
+        "xyz": [
+          -677.5,
+          0,
+          452.5
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "angle": 90,
+        "name": "cross_800_03"
+      },
+      {
+        "code": "cross_800",
+        "xyz": [
+          677.5,
+          0,
+          452.5
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "angle": 90,
+        "name": "cross_800_04"
+      },
+      {
+        "code": "rail_1400",
+        "xyz": [
+          0,
+          -422.5,
+          597.5
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "angle": 90,
+        "name": "rail_1400_05"
+      },
+      {
+        "code": "rail_1400",
+        "xyz": [
+          0,
+          422.5,
+          597.5
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "angle": 90,
+        "name": "rail_1400_06"
+      },
+      {
+        "code": "cross_800",
+        "xyz": [
+          -677.5,
+          0,
+          597.5
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "angle": 90,
+        "name": "cross_800_07"
+      },
+      {
+        "code": "cross_800",
+        "xyz": [
+          677.5,
+          0,
+          597.5
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "angle": 90,
+        "name": "cross_800_08"
+      },
+      {
+        "code": "upright_145",
+        "xyz": [
+          -677.5,
+          -422.5,
+          525
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "upright_145_09"
+      },
+      {
+        "code": "upright_145",
+        "xyz": [
+          -677.5,
+          422.5,
+          525
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "upright_145_10"
+      },
+      {
+        "code": "upright_145",
+        "xyz": [
+          677.5,
+          -422.5,
+          525
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "upright_145_11"
+      },
+      {
+        "code": "upright_145",
+        "xyz": [
+          677.5,
+          422.5,
+          525
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "upright_145_12"
+      },
+      {
+        "code": "cross_800",
+        "xyz": [
+          -266,
+          0,
+          565
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "angle": 90,
+        "name": "cross_800_13"
+      },
+      {
+        "code": "cross_800",
+        "xyz": [
+          266,
+          0,
+          565
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "angle": 90,
+        "name": "cross_800_14"
+      },
+      {
+        "code": "deck",
+        "xyz": [
+          0,
+          0,
+          624
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "deck_15"
+      },
+      {
+        "code": "gusset",
+        "xyz": [
+          -590,
+          -445,
+          468
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "gusset_16"
+      },
+      {
+        "code": "gusset",
+        "xyz": [
+          -590,
+          445,
+          468
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "gusset_17"
+      },
+      {
+        "code": "gusset",
+        "xyz": [
+          590,
+          -445,
+          468
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "gusset_18"
+      },
+      {
+        "code": "gusset",
+        "xyz": [
+          590,
+          445,
+          468
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "gusset_19"
+      },
+      {
+        "code": "bolt_m8",
+        "xyz": [
+          -620,
+          -371,
+          611
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "bolt_m8_20"
+      },
+      {
+        "code": "bolt_m8",
+        "xyz": [
+          -620,
+          371,
+          611
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "bolt_m8_21"
+      },
+      {
+        "code": "bolt_m8",
+        "xyz": [
+          -275,
+          -371,
+          611
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "bolt_m8_22"
+      },
+      {
+        "code": "bolt_m8",
+        "xyz": [
+          -275,
+          371,
+          611
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "bolt_m8_23"
+      },
+      {
+        "code": "bolt_m8",
+        "xyz": [
+          275,
+          -371,
+          611
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "bolt_m8_24"
+      },
+      {
+        "code": "bolt_m8",
+        "xyz": [
+          275,
+          371,
+          611
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "bolt_m8_25"
+      },
+      {
+        "code": "bolt_m8",
+        "xyz": [
+          620,
+          -371,
+          611
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "bolt_m8_26"
+      },
+      {
+        "code": "bolt_m8",
+        "xyz": [
+          620,
+          371,
+          611
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "bolt_m8_27"
+      },
+      {
+        "code": "leg_frame_tab",
+        "xyz": [
+          525,
+          440,
+          577
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_frame_tab_28"
+      },
+      {
+        "code": "leg_frame_tab",
+        "xyz": [
+          525,
+          -440,
+          577
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_frame_tab_29"
+      },
+      {
+        "code": "leg_frame_tab",
+        "xyz": [
+          -525,
+          440,
+          577
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_frame_tab_30"
+      },
+      {
+        "code": "leg_frame_tab",
+        "xyz": [
+          -525,
+          -440,
+          577
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_frame_tab_31"
+      }
+    ],
+    "Front_Left_Track": [
+      {
+        "code": "belt",
+        "xyz": [
+          525,
+          680,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "belt_01"
+      },
+      {
+        "code": "cheek",
+        "xyz": [
+          525,
+          626,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "cheek_02"
+      },
+      {
+        "code": "cheek",
+        "xyz": [
+          525,
+          734,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "cheek_03"
+      },
+      {
+        "code": "axle",
+        "xyz": [
+          285,
+          680,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "axle_04"
+      },
+      {
+        "code": "roller_hub",
+        "xyz": [
+          285,
+          615,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "roller_hub_05"
+      },
+      {
+        "code": "roller_hub",
+        "xyz": [
+          285,
+          745,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "roller_hub_06"
+      },
+      {
+        "code": "axle_retainer",
+        "xyz": [
+          285,
+          604,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "axle_retainer_07"
+      },
+      {
+        "code": "axle_retainer",
+        "xyz": [
+          285,
+          756,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "axle_retainer_08"
+      },
+      {
+        "code": "axle",
+        "xyz": [
+          765,
+          680,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "axle_09"
+      },
+      {
+        "code": "roller_hub",
+        "xyz": [
+          765,
+          615,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "roller_hub_10"
+      },
+      {
+        "code": "roller_hub",
+        "xyz": [
+          765,
+          745,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "roller_hub_11"
+      },
+      {
+        "code": "axle_retainer",
+        "xyz": [
+          765,
+          604,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "axle_retainer_12"
+      },
+      {
+        "code": "axle_retainer",
+        "xyz": [
+          765,
+          756,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "axle_retainer_13"
+      },
+      {
+        "code": "roller_hub",
+        "xyz": [
+          525,
+          615,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "roller_hub_14"
+      },
+      {
+        "code": "road_roller",
+        "xyz": [
+          285,
+          680,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "road_roller_15"
+      },
+      {
+        "code": "road_roller",
+        "xyz": [
+          765,
+          680,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "road_roller_16"
+      },
+      {
+        "code": "drive_sprocket",
+        "xyz": [
+          525,
+          680,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "drive_sprocket_17"
+      },
+      {
+        "code": "top_motor_riser",
+        "xyz": [
+          525,
+          744,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "top_motor_riser_18"
+      },
+      {
+        "code": "drive_jackshaft",
+        "xyz": [
+          525,
+          680,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "drive_jackshaft_19"
+      },
+      {
+        "code": "timing_belt",
+        "xyz": [
+          525,
+          748,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "timing_belt_20"
+      },
+      {
+        "code": "timing_pulley",
+        "xyz": [
+          525,
+          748,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "timing_pulley_21"
+      },
+      {
+        "code": "timing_pulley",
+        "xyz": [
+          525,
+          748,
+          510
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "timing_pulley_22"
+      },
+      {
+        "code": "timing_cover",
+        "xyz": [
+          525,
+          762,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "timing_cover_23"
+      },
+      {
+        "code": "drive_motor",
+        "xyz": [
+          525,
+          666,
+          510
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "Top_mount_motor"
+      },
+      {
+        "code": "motor_flange",
+        "xyz": [
+          525,
+          730.5,
+          510
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "motor_flange_25"
+      },
+      {
+        "code": "motor_output_shaft",
+        "xyz": [
+          525,
+          739,
+          510
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "motor_output_shaft_26"
+      },
+      {
+        "code": "motor_standoff",
+        "xyz": [
+          497,
+          738,
+          537
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "motor_standoff_27"
+      },
+      {
+        "code": "motor_standoff",
+        "xyz": [
+          553,
+          738,
+          537
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "motor_standoff_28"
+      },
+      {
+        "code": "encoder",
+        "xyz": [
+          525,
+          599,
+          510
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "encoder_29"
+      },
+      {
+        "code": "top_motor_lead",
+        "xyz": [
+          540,
+          594,
+          538
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "top_motor_lead_30"
+      }
+    ],
+    "Front_Left_Leg": [
+      {
+        "code": "leg_upper_link",
+        "xyz": [
+          466,
+          447,
+          553
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_upper_link_01"
+      },
+      {
+        "code": "leg_lower_link",
+        "xyz": [
+          466,
+          582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_lower_link_02"
+      },
+      {
+        "code": "leg_upper_link",
+        "xyz": [
+          584,
+          447,
+          553
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_upper_link_03"
+      },
+      {
+        "code": "leg_lower_link",
+        "xyz": [
+          584,
+          582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_lower_link_04"
+      },
+      {
+        "code": "leg_pivot_pin",
+        "xyz": [
+          525,
+          447,
+          553
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_pin_05"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          449,
+          447,
+          553
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_06"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          595,
+          447,
+          553
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_07"
+      },
+      {
+        "code": "leg_pivot_pin",
+        "xyz": [
+          525,
+          582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_pin_08"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          449,
+          582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_09"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          595,
+          582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_10"
+      },
+      {
+        "code": "leg_pivot_pin",
+        "xyz": [
+          525,
+          680,
+          426
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_pin_11"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          449,
+          680,
+          426
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_12"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          595,
+          680,
+          426
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_13"
+      },
+      {
+        "code": "pivot_collar",
+        "xyz": [
+          525,
+          680,
+          426
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "pivot_collar_14"
+      },
+      {
+        "code": "coilover_body",
+        "xyz": [
+          604,
+          582,
+          560
+        ],
+        "axis": [
+          0.8244007756606714,
+          0.0,
+          0
+        ],
+        "angle": 55.52778611996356,
+        "name": "coilover_body_15"
+      },
+      {
+        "code": "coilover_rod",
+        "xyz": [
+          604.0,
+          503.6819263122362,
+          613.7706177557782
+        ],
+        "axis": [
+          0.8244007756606714,
+          0.0,
+          0
+        ],
+        "angle": 55.52778611996356,
+        "name": "coilover_rod_16"
+      },
+      {
+        "code": "coilover_spring",
+        "xyz": [
+          604.0,
+          574.580393019054,
+          565.0940585242316
+        ],
+        "axis": [
+          0.8244007756606714,
+          0.0,
+          0
+        ],
+        "angle": 55.52778611996356,
+        "name": "coilover_spring_17"
+      },
+      {
+        "code": "leg_eye",
+        "xyz": [
+          604,
+          582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_eye_18"
+      },
+      {
+        "code": "leg_eye",
+        "xyz": [
+          604,
+          448,
+          652
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_eye_19"
+      },
+      {
+        "code": "actuator_barrel",
+        "xyz": [
+          446,
+          582,
+          560
+        ],
+        "axis": [
+          0.8361437835000377,
+          0.0,
+          0
+        ],
+        "angle": 56.735125258599155,
+        "name": "actuator_barrel_20"
+      },
+      {
+        "code": "actuator_rod",
+        "xyz": [
+          446.0,
+          509.25549083549674,
+          607.7203980119142
+        ],
+        "axis": [
+          0.8361437835000377,
+          0.0,
+          0
+        ],
+        "angle": 56.735125258599155,
+        "name": "actuator_rod_21"
+      },
+      {
+        "code": "leg_eye",
+        "xyz": [
+          446,
+          582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_eye_22"
+      },
+      {
+        "code": "leg_eye",
+        "xyz": [
+          446,
+          457,
+          642
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_eye_23"
+      }
+    ],
+    "Front_Right_Track": [
+      {
+        "code": "belt",
+        "xyz": [
+          525,
+          -680,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "belt_01"
+      },
+      {
+        "code": "cheek",
+        "xyz": [
+          525,
+          -626,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "cheek_02"
+      },
+      {
+        "code": "cheek",
+        "xyz": [
+          525,
+          -734,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "cheek_03"
+      },
+      {
+        "code": "axle",
+        "xyz": [
+          765,
+          -680,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "axle_04"
+      },
+      {
+        "code": "roller_hub",
+        "xyz": [
+          765,
+          -615,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "roller_hub_05"
+      },
+      {
+        "code": "roller_hub",
+        "xyz": [
+          765,
+          -745,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "roller_hub_06"
+      },
+      {
+        "code": "axle_retainer",
+        "xyz": [
+          765,
+          -604,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "axle_retainer_07"
+      },
+      {
+        "code": "axle_retainer",
+        "xyz": [
+          765,
+          -756,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "axle_retainer_08"
+      },
+      {
+        "code": "axle",
+        "xyz": [
+          285,
+          -680,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "axle_09"
+      },
+      {
+        "code": "roller_hub",
+        "xyz": [
+          285,
+          -615,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "roller_hub_10"
+      },
+      {
+        "code": "roller_hub",
+        "xyz": [
+          285,
+          -745,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "roller_hub_11"
+      },
+      {
+        "code": "axle_retainer",
+        "xyz": [
+          285,
+          -604,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "axle_retainer_12"
+      },
+      {
+        "code": "axle_retainer",
+        "xyz": [
+          285,
+          -756,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "axle_retainer_13"
+      },
+      {
+        "code": "roller_hub",
+        "xyz": [
+          525,
+          -615,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "roller_hub_14"
+      },
+      {
+        "code": "road_roller",
+        "xyz": [
+          765,
+          -680,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "road_roller_15"
+      },
+      {
+        "code": "road_roller",
+        "xyz": [
+          285,
+          -680,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "road_roller_16"
+      },
+      {
+        "code": "drive_sprocket",
+        "xyz": [
+          525,
+          -680,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "drive_sprocket_17"
+      },
+      {
+        "code": "top_motor_riser",
+        "xyz": [
+          525,
+          -744,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "top_motor_riser_18"
+      },
+      {
+        "code": "drive_jackshaft",
+        "xyz": [
+          525,
+          -680,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "drive_jackshaft_19"
+      },
+      {
+        "code": "timing_belt",
+        "xyz": [
+          525,
+          -748,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "timing_belt_20"
+      },
+      {
+        "code": "timing_pulley",
+        "xyz": [
+          525,
+          -748,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "timing_pulley_21"
+      },
+      {
+        "code": "timing_pulley",
+        "xyz": [
+          525,
+          -748,
+          510
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "timing_pulley_22"
+      },
+      {
+        "code": "timing_cover",
+        "xyz": [
+          525,
+          -762,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "timing_cover_23"
+      },
+      {
+        "code": "drive_motor",
+        "xyz": [
+          525,
+          -666,
+          510
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "Top_mount_motor"
+      },
+      {
+        "code": "motor_flange",
+        "xyz": [
+          525,
+          -730.5,
+          510
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "motor_flange_25"
+      },
+      {
+        "code": "motor_output_shaft",
+        "xyz": [
+          525,
+          -739,
+          510
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "motor_output_shaft_26"
+      },
+      {
+        "code": "motor_standoff",
+        "xyz": [
+          553,
+          -738,
+          537
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "motor_standoff_27"
+      },
+      {
+        "code": "motor_standoff",
+        "xyz": [
+          497,
+          -738,
+          537
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "motor_standoff_28"
+      },
+      {
+        "code": "encoder",
+        "xyz": [
+          525,
+          -599,
+          510
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "encoder_29"
+      },
+      {
+        "code": "top_motor_lead",
+        "xyz": [
+          510,
+          -594,
+          538
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "top_motor_lead_30"
+      }
+    ],
+    "Front_Right_Leg": [
+      {
+        "code": "leg_upper_link",
+        "xyz": [
+          466,
+          -447,
+          553
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "leg_upper_link_01"
+      },
+      {
+        "code": "leg_lower_link",
+        "xyz": [
+          466,
+          -582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "leg_lower_link_02"
+      },
+      {
+        "code": "leg_upper_link",
+        "xyz": [
+          584,
+          -447,
+          553
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "leg_upper_link_03"
+      },
+      {
+        "code": "leg_lower_link",
+        "xyz": [
+          584,
+          -582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "leg_lower_link_04"
+      },
+      {
+        "code": "leg_pivot_pin",
+        "xyz": [
+          525,
+          -447,
+          553
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_pin_05"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          449,
+          -447,
+          553
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_06"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          595,
+          -447,
+          553
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_07"
+      },
+      {
+        "code": "leg_pivot_pin",
+        "xyz": [
+          525,
+          -582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_pin_08"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          449,
+          -582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_09"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          595,
+          -582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_10"
+      },
+      {
+        "code": "leg_pivot_pin",
+        "xyz": [
+          525,
+          -680,
+          426
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_pin_11"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          449,
+          -680,
+          426
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_12"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          595,
+          -680,
+          426
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_13"
+      },
+      {
+        "code": "pivot_collar",
+        "xyz": [
+          525,
+          -680,
+          426
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "pivot_collar_14"
+      },
+      {
+        "code": "coilover_body",
+        "xyz": [
+          446,
+          -582,
+          560
+        ],
+        "axis": [
+          -0.8244007756606714,
+          0.0,
+          0
+        ],
+        "angle": 55.52778611996356,
+        "name": "coilover_body_15"
+      },
+      {
+        "code": "coilover_rod",
+        "xyz": [
+          446.0,
+          -503.6819263122362,
+          613.7706177557782
+        ],
+        "axis": [
+          -0.8244007756606714,
+          0.0,
+          0
+        ],
+        "angle": 55.52778611996356,
+        "name": "coilover_rod_16"
+      },
+      {
+        "code": "coilover_spring",
+        "xyz": [
+          446.0,
+          -574.580393019054,
+          565.0940585242316
+        ],
+        "axis": [
+          -0.8244007756606714,
+          0.0,
+          0
+        ],
+        "angle": 55.52778611996356,
+        "name": "coilover_spring_17"
+      },
+      {
+        "code": "leg_eye",
+        "xyz": [
+          446,
+          -582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_eye_18"
+      },
+      {
+        "code": "leg_eye",
+        "xyz": [
+          446,
+          -448,
+          652
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_eye_19"
+      },
+      {
+        "code": "actuator_barrel",
+        "xyz": [
+          604,
+          -582,
+          560
+        ],
+        "axis": [
+          -0.8361437835000377,
+          0.0,
+          0
+        ],
+        "angle": 56.735125258599155,
+        "name": "actuator_barrel_20"
+      },
+      {
+        "code": "actuator_rod",
+        "xyz": [
+          604.0,
+          -509.25549083549674,
+          607.7203980119142
+        ],
+        "axis": [
+          -0.8361437835000377,
+          0.0,
+          0
+        ],
+        "angle": 56.735125258599155,
+        "name": "actuator_rod_21"
+      },
+      {
+        "code": "leg_eye",
+        "xyz": [
+          604,
+          -582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_eye_22"
+      },
+      {
+        "code": "leg_eye",
+        "xyz": [
+          604,
+          -457,
+          642
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_eye_23"
+      }
+    ],
+    "Rear_Left_Track": [
+      {
+        "code": "belt",
+        "xyz": [
+          -525,
+          680,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "belt_01"
+      },
+      {
+        "code": "cheek",
+        "xyz": [
+          -525,
+          626,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "cheek_02"
+      },
+      {
+        "code": "cheek",
+        "xyz": [
+          -525,
+          734,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "cheek_03"
+      },
+      {
+        "code": "axle",
+        "xyz": [
+          -765,
+          680,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "axle_04"
+      },
+      {
+        "code": "roller_hub",
+        "xyz": [
+          -765,
+          615,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "roller_hub_05"
+      },
+      {
+        "code": "roller_hub",
+        "xyz": [
+          -765,
+          745,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "roller_hub_06"
+      },
+      {
+        "code": "axle_retainer",
+        "xyz": [
+          -765,
+          604,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "axle_retainer_07"
+      },
+      {
+        "code": "axle_retainer",
+        "xyz": [
+          -765,
+          756,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "axle_retainer_08"
+      },
+      {
+        "code": "axle",
+        "xyz": [
+          -285,
+          680,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "axle_09"
+      },
+      {
+        "code": "roller_hub",
+        "xyz": [
+          -285,
+          615,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "roller_hub_10"
+      },
+      {
+        "code": "roller_hub",
+        "xyz": [
+          -285,
+          745,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "roller_hub_11"
+      },
+      {
+        "code": "axle_retainer",
+        "xyz": [
+          -285,
+          604,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "axle_retainer_12"
+      },
+      {
+        "code": "axle_retainer",
+        "xyz": [
+          -285,
+          756,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "axle_retainer_13"
+      },
+      {
+        "code": "roller_hub",
+        "xyz": [
+          -525,
+          615,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "roller_hub_14"
+      },
+      {
+        "code": "road_roller",
+        "xyz": [
+          -765,
+          680,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "road_roller_15"
+      },
+      {
+        "code": "road_roller",
+        "xyz": [
+          -285,
+          680,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "road_roller_16"
+      },
+      {
+        "code": "drive_sprocket",
+        "xyz": [
+          -525,
+          680,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "drive_sprocket_17"
+      },
+      {
+        "code": "top_motor_riser",
+        "xyz": [
+          -525,
+          744,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "top_motor_riser_18"
+      },
+      {
+        "code": "drive_jackshaft",
+        "xyz": [
+          -525,
+          680,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "drive_jackshaft_19"
+      },
+      {
+        "code": "timing_belt",
+        "xyz": [
+          -525,
+          748,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "timing_belt_20"
+      },
+      {
+        "code": "timing_pulley",
+        "xyz": [
+          -525,
+          748,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "timing_pulley_21"
+      },
+      {
+        "code": "timing_pulley",
+        "xyz": [
+          -525,
+          748,
+          510
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "timing_pulley_22"
+      },
+      {
+        "code": "timing_cover",
+        "xyz": [
+          -525,
+          762,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "timing_cover_23"
+      },
+      {
+        "code": "drive_motor",
+        "xyz": [
+          -525,
+          666,
+          510
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "Top_mount_motor"
+      },
+      {
+        "code": "motor_flange",
+        "xyz": [
+          -525,
+          730.5,
+          510
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "motor_flange_25"
+      },
+      {
+        "code": "motor_output_shaft",
+        "xyz": [
+          -525,
+          739,
+          510
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "motor_output_shaft_26"
+      },
+      {
+        "code": "motor_standoff",
+        "xyz": [
+          -553,
+          738,
+          537
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "motor_standoff_27"
+      },
+      {
+        "code": "motor_standoff",
+        "xyz": [
+          -497,
+          738,
+          537
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "motor_standoff_28"
+      },
+      {
+        "code": "encoder",
+        "xyz": [
+          -525,
+          599,
+          510
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "encoder_29"
+      },
+      {
+        "code": "top_motor_lead",
+        "xyz": [
+          -510,
+          594,
+          538
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "top_motor_lead_30"
+      }
+    ],
+    "Rear_Left_Leg": [
+      {
+        "code": "leg_upper_link",
+        "xyz": [
+          -584,
+          447,
+          553
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_upper_link_01"
+      },
+      {
+        "code": "leg_lower_link",
+        "xyz": [
+          -584,
+          582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_lower_link_02"
+      },
+      {
+        "code": "leg_upper_link",
+        "xyz": [
+          -466,
+          447,
+          553
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_upper_link_03"
+      },
+      {
+        "code": "leg_lower_link",
+        "xyz": [
+          -466,
+          582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_lower_link_04"
+      },
+      {
+        "code": "leg_pivot_pin",
+        "xyz": [
+          -525,
+          447,
+          553
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_pin_05"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          -601,
+          447,
+          553
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_06"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          -455,
+          447,
+          553
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_07"
+      },
+      {
+        "code": "leg_pivot_pin",
+        "xyz": [
+          -525,
+          582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_pin_08"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          -601,
+          582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_09"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          -455,
+          582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_10"
+      },
+      {
+        "code": "leg_pivot_pin",
+        "xyz": [
+          -525,
+          680,
+          426
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_pin_11"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          -601,
+          680,
+          426
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_12"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          -455,
+          680,
+          426
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_13"
+      },
+      {
+        "code": "pivot_collar",
+        "xyz": [
+          -525,
+          680,
+          426
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "pivot_collar_14"
+      },
+      {
+        "code": "coilover_body",
+        "xyz": [
+          -446,
+          582,
+          560
+        ],
+        "axis": [
+          0.8244007756606714,
+          0.0,
+          0
+        ],
+        "angle": 55.52778611996356,
+        "name": "coilover_body_15"
+      },
+      {
+        "code": "coilover_rod",
+        "xyz": [
+          -446.0,
+          503.6819263122362,
+          613.7706177557782
+        ],
+        "axis": [
+          0.8244007756606714,
+          0.0,
+          0
+        ],
+        "angle": 55.52778611996356,
+        "name": "coilover_rod_16"
+      },
+      {
+        "code": "coilover_spring",
+        "xyz": [
+          -446.0,
+          574.580393019054,
+          565.0940585242316
+        ],
+        "axis": [
+          0.8244007756606714,
+          0.0,
+          0
+        ],
+        "angle": 55.52778611996356,
+        "name": "coilover_spring_17"
+      },
+      {
+        "code": "leg_eye",
+        "xyz": [
+          -446,
+          582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_eye_18"
+      },
+      {
+        "code": "leg_eye",
+        "xyz": [
+          -446,
+          448,
+          652
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_eye_19"
+      },
+      {
+        "code": "actuator_barrel",
+        "xyz": [
+          -604,
+          582,
+          560
+        ],
+        "axis": [
+          0.8361437835000377,
+          0.0,
+          0
+        ],
+        "angle": 56.735125258599155,
+        "name": "actuator_barrel_20"
+      },
+      {
+        "code": "actuator_rod",
+        "xyz": [
+          -604.0,
+          509.25549083549674,
+          607.7203980119142
+        ],
+        "axis": [
+          0.8361437835000377,
+          0.0,
+          0
+        ],
+        "angle": 56.735125258599155,
+        "name": "actuator_rod_21"
+      },
+      {
+        "code": "leg_eye",
+        "xyz": [
+          -604,
+          582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_eye_22"
+      },
+      {
+        "code": "leg_eye",
+        "xyz": [
+          -604,
+          457,
+          642
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_eye_23"
+      }
+    ],
+    "Rear_Right_Track": [
+      {
+        "code": "belt",
+        "xyz": [
+          -525,
+          -680,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "belt_01"
+      },
+      {
+        "code": "cheek",
+        "xyz": [
+          -525,
+          -626,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "cheek_02"
+      },
+      {
+        "code": "cheek",
+        "xyz": [
+          -525,
+          -734,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "cheek_03"
+      },
+      {
+        "code": "axle",
+        "xyz": [
+          -285,
+          -680,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "axle_04"
+      },
+      {
+        "code": "roller_hub",
+        "xyz": [
+          -285,
+          -615,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "roller_hub_05"
+      },
+      {
+        "code": "roller_hub",
+        "xyz": [
+          -285,
+          -745,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "roller_hub_06"
+      },
+      {
+        "code": "axle_retainer",
+        "xyz": [
+          -285,
+          -604,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "axle_retainer_07"
+      },
+      {
+        "code": "axle_retainer",
+        "xyz": [
+          -285,
+          -756,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "axle_retainer_08"
+      },
+      {
+        "code": "axle",
+        "xyz": [
+          -765,
+          -680,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "axle_09"
+      },
+      {
+        "code": "roller_hub",
+        "xyz": [
+          -765,
+          -615,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "roller_hub_10"
+      },
+      {
+        "code": "roller_hub",
+        "xyz": [
+          -765,
+          -745,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "roller_hub_11"
+      },
+      {
+        "code": "axle_retainer",
+        "xyz": [
+          -765,
+          -604,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "axle_retainer_12"
+      },
+      {
+        "code": "axle_retainer",
+        "xyz": [
+          -765,
+          -756,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "axle_retainer_13"
+      },
+      {
+        "code": "roller_hub",
+        "xyz": [
+          -525,
+          -615,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "roller_hub_14"
+      },
+      {
+        "code": "road_roller",
+        "xyz": [
+          -285,
+          -680,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "road_roller_15"
+      },
+      {
+        "code": "road_roller",
+        "xyz": [
+          -765,
+          -680,
+          76.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "road_roller_16"
+      },
+      {
+        "code": "drive_sprocket",
+        "xyz": [
+          -525,
+          -680,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "drive_sprocket_17"
+      },
+      {
+        "code": "top_motor_riser",
+        "xyz": [
+          -525,
+          -744,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "top_motor_riser_18"
+      },
+      {
+        "code": "drive_jackshaft",
+        "xyz": [
+          -525,
+          -680,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "drive_jackshaft_19"
+      },
+      {
+        "code": "timing_belt",
+        "xyz": [
+          -525,
+          -748,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "timing_belt_20"
+      },
+      {
+        "code": "timing_pulley",
+        "xyz": [
+          -525,
+          -748,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "timing_pulley_21"
+      },
+      {
+        "code": "timing_pulley",
+        "xyz": [
+          -525,
+          -748,
+          510
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "timing_pulley_22"
+      },
+      {
+        "code": "timing_cover",
+        "xyz": [
+          -525,
+          -762,
+          369
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "timing_cover_23"
+      },
+      {
+        "code": "drive_motor",
+        "xyz": [
+          -525,
+          -666,
+          510
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "Top_mount_motor"
+      },
+      {
+        "code": "motor_flange",
+        "xyz": [
+          -525,
+          -730.5,
+          510
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "motor_flange_25"
+      },
+      {
+        "code": "motor_output_shaft",
+        "xyz": [
+          -525,
+          -739,
+          510
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "motor_output_shaft_26"
+      },
+      {
+        "code": "motor_standoff",
+        "xyz": [
+          -497,
+          -738,
+          537
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "motor_standoff_27"
+      },
+      {
+        "code": "motor_standoff",
+        "xyz": [
+          -553,
+          -738,
+          537
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "motor_standoff_28"
+      },
+      {
+        "code": "encoder",
+        "xyz": [
+          -525,
+          -599,
+          510
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "encoder_29"
+      },
+      {
+        "code": "top_motor_lead",
+        "xyz": [
+          -540,
+          -594,
+          538
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "top_motor_lead_30"
+      }
+    ],
+    "Rear_Right_Leg": [
+      {
+        "code": "leg_upper_link",
+        "xyz": [
+          -584,
+          -447,
+          553
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "leg_upper_link_01"
+      },
+      {
+        "code": "leg_lower_link",
+        "xyz": [
+          -584,
+          -582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "leg_lower_link_02"
+      },
+      {
+        "code": "leg_upper_link",
+        "xyz": [
+          -466,
+          -447,
+          553
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "leg_upper_link_03"
+      },
+      {
+        "code": "leg_lower_link",
+        "xyz": [
+          -466,
+          -582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "leg_lower_link_04"
+      },
+      {
+        "code": "leg_pivot_pin",
+        "xyz": [
+          -525,
+          -447,
+          553
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_pin_05"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          -601,
+          -447,
+          553
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_06"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          -455,
+          -447,
+          553
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_07"
+      },
+      {
+        "code": "leg_pivot_pin",
+        "xyz": [
+          -525,
+          -582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_pin_08"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          -601,
+          -582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_09"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          -455,
+          -582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_10"
+      },
+      {
+        "code": "leg_pivot_pin",
+        "xyz": [
+          -525,
+          -680,
+          426
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_pin_11"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          -601,
+          -680,
+          426
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_12"
+      },
+      {
+        "code": "leg_pivot_washer",
+        "xyz": [
+          -455,
+          -680,
+          426
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_pivot_washer_13"
+      },
+      {
+        "code": "pivot_collar",
+        "xyz": [
+          -525,
+          -680,
+          426
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "pivot_collar_14"
+      },
+      {
+        "code": "coilover_body",
+        "xyz": [
+          -604,
+          -582,
+          560
+        ],
+        "axis": [
+          -0.8244007756606714,
+          0.0,
+          0
+        ],
+        "angle": 55.52778611996356,
+        "name": "coilover_body_15"
+      },
+      {
+        "code": "coilover_rod",
+        "xyz": [
+          -604.0,
+          -503.6819263122362,
+          613.7706177557782
+        ],
+        "axis": [
+          -0.8244007756606714,
+          0.0,
+          0
+        ],
+        "angle": 55.52778611996356,
+        "name": "coilover_rod_16"
+      },
+      {
+        "code": "coilover_spring",
+        "xyz": [
+          -604.0,
+          -574.580393019054,
+          565.0940585242316
+        ],
+        "axis": [
+          -0.8244007756606714,
+          0.0,
+          0
+        ],
+        "angle": 55.52778611996356,
+        "name": "coilover_spring_17"
+      },
+      {
+        "code": "leg_eye",
+        "xyz": [
+          -604,
+          -582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_eye_18"
+      },
+      {
+        "code": "leg_eye",
+        "xyz": [
+          -604,
+          -448,
+          652
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_eye_19"
+      },
+      {
+        "code": "actuator_barrel",
+        "xyz": [
+          -446,
+          -582,
+          560
+        ],
+        "axis": [
+          -0.8361437835000377,
+          0.0,
+          0
+        ],
+        "angle": 56.735125258599155,
+        "name": "actuator_barrel_20"
+      },
+      {
+        "code": "actuator_rod",
+        "xyz": [
+          -446.0,
+          -509.25549083549674,
+          607.7203980119142
+        ],
+        "axis": [
+          -0.8361437835000377,
+          0.0,
+          0
+        ],
+        "angle": 56.735125258599155,
+        "name": "actuator_rod_21"
+      },
+      {
+        "code": "leg_eye",
+        "xyz": [
+          -446,
+          -582,
+          560
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_eye_22"
+      },
+      {
+        "code": "leg_eye",
+        "xyz": [
+          -446,
+          -457,
+          642
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "leg_eye_23"
+      }
+    ],
+    "Power_and_Control": [
+      {
+        "code": "battery_box",
+        "xyz": [
+          343,
+          0,
+          699
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "battery_box_01"
+      },
+      {
+        "code": "battery_lid",
+        "xyz": [
+          343,
+          0,
+          774
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "battery_lid_02"
+      },
+      {
+        "code": "bolt_m8",
+        "xyz": [
+          167,
+          -186,
+          757
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "bolt_m8_03"
+      },
+      {
+        "code": "bolt_m8",
+        "xyz": [
+          167,
+          186,
+          757
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "bolt_m8_04"
+      },
+      {
+        "code": "bolt_m8",
+        "xyz": [
+          519,
+          -186,
+          757
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "bolt_m8_05"
+      },
+      {
+        "code": "bolt_m8",
+        "xyz": [
+          519,
+          186,
+          757
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "bolt_m8_06"
+      },
+      {
+        "code": "controller_box",
+        "xyz": [
+          -360,
+          0,
+          681
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "controller_box_07"
+      },
+      {
+        "code": "controller_lid",
+        "xyz": [
+          -360,
+          0,
+          737
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "controller_lid_08"
+      },
+      {
+        "code": "imu_case",
+        "xyz": [
+          -297,
+          -138,
+          753
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "imu_case_09"
+      },
+      {
+        "code": "gland",
+        "xyz": [
+          148,
+          -123,
+          694
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "angle": -90,
+        "name": "gland_10"
+      },
+      {
+        "code": "gland",
+        "xyz": [
+          148,
+          -69,
+          694
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "angle": -90,
+        "name": "gland_11"
+      },
+      {
+        "code": "gland",
+        "xyz": [
+          148,
+          69,
+          694
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "angle": -90,
+        "name": "gland_12"
+      },
+      {
+        "code": "gland",
+        "xyz": [
+          148,
+          123,
+          694
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "angle": -90,
+        "name": "gland_13"
+      },
+      {
+        "code": "antenna",
+        "xyz": [
+          -609,
+          -310,
+          633
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "antenna_14"
+      },
+      {
+        "code": "battery_cable_pair",
+        "xyz": [
+          148,
+          -124,
+          701
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "battery_cable_pair_15"
+      }
+    ],
+    "Perception": [
+      {
+        "code": "mast_760",
+        "xyz": [
+          600,
+          0,
+          1008
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "mast_760_01"
+      },
+      {
+        "code": "mast_base",
+        "xyz": [
+          600,
+          0,
+          632
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "mast_base_02"
+      },
+      {
+        "code": "lidar_extension",
+        "xyz": [
+          600,
+          0,
+          1388
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "lidar_extension_03"
+      },
+      {
+        "code": "lidar_endcap",
+        "xyz": [
+          600,
+          0,
+          1593
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "lidar_endcap_04"
+      },
+      {
+        "code": "lidar_glass",
+        "xyz": [
+          600,
+          0,
+          1618
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "lidar_glass_05"
+      },
+      {
+        "code": "lidar_endcap",
+        "xyz": [
+          600,
+          0,
+          1721
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "lidar_endcap_06"
+      },
+      {
+        "code": "camera_bracket",
+        "xyz": [
+          625,
+          0,
+          1237
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "camera_bracket_07"
+      },
+      {
+        "code": "front_camera_case",
+        "xyz": [
+          674,
+          0,
+          1273
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "front_camera_case_08"
+      },
+      {
+        "code": "camera_lens",
+        "xyz": [
+          692,
+          -54,
+          1273
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "angle": 90,
+        "name": "camera_lens_09"
+      },
+      {
+        "code": "camera_lens",
+        "xyz": [
+          692,
+          0,
+          1273
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "angle": 90,
+        "name": "camera_lens_10"
+      },
+      {
+        "code": "camera_lens",
+        "xyz": [
+          692,
+          54,
+          1273
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "angle": 90,
+        "name": "camera_lens_11"
+      },
+      {
+        "code": "headlight_case",
+        "xyz": [
+          657,
+          -216,
+          1281
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "headlight_case_12"
+      },
+      {
+        "code": "headlight_lens",
+        "xyz": [
+          685,
+          -216,
+          1281
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "headlight_lens_13"
+      },
+      {
+        "code": "headlight_case",
+        "xyz": [
+          657,
+          216,
+          1281
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "headlight_case_14"
+      },
+      {
+        "code": "headlight_lens",
+        "xyz": [
+          685,
+          216,
+          1281
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "headlight_lens_15"
+      },
+      {
+        "code": "rear_camera_case",
+        "xyz": [
+          -699,
+          0,
+          500
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "rear_camera_case_16"
+      },
+      {
+        "code": "camera_lens",
+        "xyz": [
+          -720,
+          0,
+          503
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "angle": -90,
+        "name": "camera_lens_17"
+      },
+      {
+        "code": "tof_case",
+        "xyz": [
+          -675,
+          -405,
+          404
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "tof_case_18"
+      },
+      {
+        "code": "tof_window",
+        "xyz": [
+          -675,
+          -405,
+          392
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "tof_window_19"
+      },
+      {
+        "code": "tof_case",
+        "xyz": [
+          -675,
+          405,
+          404
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "tof_case_20"
+      },
+      {
+        "code": "tof_window",
+        "xyz": [
+          -675,
+          405,
+          392
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "tof_window_21"
+      },
+      {
+        "code": "tof_case",
+        "xyz": [
+          675,
+          -405,
+          404
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "tof_case_22"
+      },
+      {
+        "code": "tof_window",
+        "xyz": [
+          675,
+          -405,
+          392
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "tof_window_23"
+      },
+      {
+        "code": "tof_case",
+        "xyz": [
+          675,
+          405,
+          404
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "tof_case_24"
+      },
+      {
+        "code": "tof_window",
+        "xyz": [
+          675,
+          405,
+          392
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "tof_window_25"
+      },
+      {
+        "code": "mast_harness",
+        "xyz": [
+          597,
+          -42,
+          634
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "mast_harness_26"
+      }
+    ],
+    "Center_Drill": [
+      {
+        "code": "drill_upright",
+        "xyz": [
+          0,
+          -153,
+          970
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "drill_upright_01"
+      },
+      {
+        "code": "drill_upright",
+        "xyz": [
+          0,
+          153,
+          970
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "drill_upright_02"
+      },
+      {
+        "code": "tower_foot",
+        "xyz": [
+          0,
+          -153,
+          634
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "tower_foot_03"
+      },
+      {
+        "code": "tower_foot",
+        "xyz": [
+          0,
+          153,
+          634
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "tower_foot_04"
+      },
+      {
+        "code": "tower_top",
+        "xyz": [
+          0,
+          0,
+          1314
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "tower_top_05"
+      },
+      {
+        "code": "linear_guide",
+        "xyz": [
+          0,
+          -113,
+          678
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "linear_guide_06"
+      },
+      {
+        "code": "linear_guide",
+        "xyz": [
+          0,
+          113,
+          678
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "linear_guide_07"
+      },
+      {
+        "code": "lead_screw",
+        "xyz": [
+          -56,
+          0,
+          712
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "lead_screw_08"
+      },
+      {
+        "code": "feed_motor",
+        "xyz": [
+          -56,
+          0,
+          1323
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "feed_motor_09"
+      },
+      {
+        "code": "drill_carriage",
+        "xyz": [
+          0,
+          0,
+          1047
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "drill_carriage_10"
+      },
+      {
+        "code": "spindle_motor",
+        "xyz": [
+          0,
+          0,
+          1067
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "spindle_motor_11"
+      },
+      {
+        "code": "drill_chuck",
+        "xyz": [
+          0,
+          0,
+          979
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "drill_chuck_12"
+      },
+      {
+        "code": "auger_shaft",
+        "xyz": [
+          0,
+          0,
+          535
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "auger_shaft_13"
+      },
+      {
+        "code": "auger_flight",
+        "xyz": [
+          0,
+          0,
+          549
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "auger_flight_14"
+      },
+      {
+        "code": "drill_loom",
+        "xyz": [
+          -31,
+          64,
+          1237
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "drill_loom_15"
+      }
+    ],
+    "Sample_Handling": [
+      {
+        "code": "sample_collar",
+        "xyz": [
+          0,
+          0,
+          628
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "sample_collar_01"
+      },
+      {
+        "code": "sample_chute",
+        "xyz": [
+          0,
+          -49,
+          637
+        ],
+        "axis": [
+          0.9168479059603465,
+          -0.27987988708263206,
+          0
+        ],
+        "angle": 106.54123988016656,
+        "name": "sample_chute_02"
+      },
+      {
+        "code": "drawer_shell",
+        "xyz": [
+          -58,
+          -247,
+          544
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "drawer_shell_03"
+      },
+      {
+        "code": "drawer_front",
+        "xyz": [
+          -58,
+          -313,
+          547
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "drawer_front_04"
+      },
+      {
+        "code": "regolith_cup",
+        "xyz": [
+          -58,
+          -247,
+          518
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "regolith_cup_05"
+      }
+    ],
+    "Science_and_Thermal": [
+      {
+        "code": "science_case",
+        "xyz": [
+          -273,
+          -284,
+          686
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "science_case_01"
+      },
+      {
+        "code": "science_cap",
+        "xyz": [
+          -273,
+          -284,
+          747
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "science_cap_02"
+      },
+      {
+        "code": "science_window",
+        "xyz": [
+          -273,
+          -359,
+          703
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "angle": 90,
+        "name": "science_window_03"
+      },
+      {
+        "code": "thermal_panel",
+        "xyz": [
+          -433,
+          -197,
+          680
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "thermal_panel_04"
+      },
+      {
+        "code": "thermal_panel",
+        "xyz": [
+          345,
+          212,
+          700
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 180,
+        "name": "thermal_panel_05"
+      },
+      {
+        "code": "thermal_spreader",
+        "xyz": [
+          350,
+          0,
+          611
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "thermal_spreader_06"
+      }
+    ],
+    "Solar_Deployment": [
+      {
+        "code": "solar_support",
+        "xyz": [
+          -628,
+          -191,
+          630
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "solar_support_01"
+      },
+      {
+        "code": "solar_hinge",
+        "xyz": [
+          -628,
+          -191,
+          849
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "solar_hinge_02"
+      },
+      {
+        "code": "solar_pin",
+        "xyz": [
+          -628,
+          -191,
+          849
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "solar_pin_03"
+      },
+      {
+        "code": "solar_support",
+        "xyz": [
+          -628,
+          191,
+          630
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "solar_support_04"
+      },
+      {
+        "code": "solar_hinge",
+        "xyz": [
+          -628,
+          191,
+          849
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "solar_hinge_05"
+      },
+      {
+        "code": "solar_pin",
+        "xyz": [
+          -628,
+          191,
+          849
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "solar_pin_06"
+      },
+      {
+        "code": "solar_frame",
+        "xyz": [
+          -628,
+          0,
+          849
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "angle": -18,
+        "name": "solar_frame_07"
+      },
+      {
+        "code": "solar_cells",
+        "xyz": [
+          -628,
+          0,
+          849
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "angle": -18,
+        "name": "solar_cells_08"
+      },
+      {
+        "code": "solar_hinge",
+        "xyz": [
+          -445.3971488713305,
+          -191,
+          908.3312629199899
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "solar_hinge_09"
+      },
+      {
+        "code": "solar_pin",
+        "xyz": [
+          -445.3971488713305,
+          -191,
+          908.3312629199899
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "solar_pin_10"
+      },
+      {
+        "code": "solar_hinge",
+        "xyz": [
+          -445.3971488713305,
+          191,
+          908.3312629199899
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "solar_hinge_11"
+      },
+      {
+        "code": "solar_pin",
+        "xyz": [
+          -445.3971488713305,
+          191,
+          908.3312629199899
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "solar_pin_12"
+      },
+      {
+        "code": "solar_frame",
+        "xyz": [
+          -445.3971488713305,
+          0,
+          908.3312629199899
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "angle": -9,
+        "name": "solar_frame_13"
+      },
+      {
+        "code": "solar_cells",
+        "xyz": [
+          -445.3971488713305,
+          0,
+          908.3312629199899
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "angle": -9,
+        "name": "solar_cells_14"
+      },
+      {
+        "code": "solar_latch",
+        "xyz": [
+          -254,
+          -201,
+          916
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "solar_latch_15"
+      },
+      {
+        "code": "solar_latch",
+        "xyz": [
+          -254,
+          201,
+          916
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "angle": 0,
+        "name": "solar_latch_16"
+      }
+    ]
+  },
+  "palette": {
+    "aluminum": [
+      0.64,
+      0.67,
+      0.7
+    ],
+    "steel": [
+      0.34,
+      0.39,
+      0.43
+    ],
+    "dark metal": [
+      0.13,
+      0.17,
+      0.2
+    ],
+    "rubber": [
+      0.065,
+      0.072,
+      0.079
+    ],
+    "housing": [
+      0.095,
+      0.115,
+      0.13
+    ],
+    "glass": [
+      0.037,
+      0.19,
+      0.27
+    ],
+    "lens": [
+      0.71,
+      0.74,
+      0.62
+    ],
+    "sensor": [
+      0.26,
+      0.13,
+      0.36
+    ],
+    "wiring": [
+      0.12,
+      0.14,
+      0.16
+    ],
+    "orange": [
+      0.87,
+      0.28,
+      0.055
+    ],
+    "label": [
+      0.66,
+      0.72,
+      0.74
+    ]
+  },
+  "envelope": [
+    1673.0,
+    1530.0,
+    1746.0
+  ],
+  "instance_count": 326
+}
