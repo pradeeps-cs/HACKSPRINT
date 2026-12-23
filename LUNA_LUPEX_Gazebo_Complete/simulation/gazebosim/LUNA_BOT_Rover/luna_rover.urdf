@@ -1,0 +1,574 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="luna_rover">
+  <link name="base_link">
+    <inertial>
+      <mass value="42" />
+      <inertia ixx="4.7" iyy="8.3" izz="9.9" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="lupex_base_link_alloy">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_base_link_alloy.obj" />
+      </geometry>
+      <material name="lupex_alloy">
+        <color rgba="0.4400 0.4900 0.5300 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_base_link_ceramic">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_base_link_ceramic.obj" />
+      </geometry>
+      <material name="lupex_ceramic">
+        <color rgba="0.8300 0.8900 0.9000 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_base_link_copper">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_base_link_copper.obj" />
+      </geometry>
+      <material name="lupex_copper">
+        <color rgba="0.5900 0.3000 0.1000 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_base_link_foil">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_base_link_foil.obj" />
+      </geometry>
+      <material name="lupex_foil">
+        <color rgba="0.5800 0.3500 0.0550 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_base_link_foil_light">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_base_link_foil_light.obj" />
+      </geometry>
+      <material name="lupex_foil_light">
+        <color rgba="0.7700 0.5200 0.0980 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_base_link_foil_shade">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_base_link_foil_shade.obj" />
+      </geometry>
+      <material name="lupex_foil_shade">
+        <color rgba="0.3600 0.2000 0.0300 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_base_link_glass">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_base_link_glass.obj" />
+      </geometry>
+      <material name="lupex_glass">
+        <color rgba="0.0450 0.1900 0.2600 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_base_link_graphite">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_base_link_graphite.obj" />
+      </geometry>
+      <material name="lupex_graphite">
+        <color rgba="0.0650 0.0810 0.0950 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_base_link_light_alloy">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_base_link_light_alloy.obj" />
+      </geometry>
+      <material name="lupex_light_alloy">
+        <color rgba="0.7200 0.7600 0.7700 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_base_link_solar_blue">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_base_link_solar_blue.obj" />
+      </geometry>
+      <material name="lupex_solar_blue">
+        <color rgba="0.0250 0.0490 0.0950 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_base_link_solar_dark">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_base_link_solar_dark.obj" />
+      </geometry>
+      <material name="lupex_solar_dark">
+        <color rgba="0.0230 0.0360 0.0650 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_base_link_titanium">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_base_link_titanium.obj" />
+      </geometry>
+      <material name="lupex_titanium">
+        <color rgba="0.2700 0.3100 0.3500 1.0000" />
+      </material>
+    </visual>
+  </link>
+  <link name="front_left_wheel">
+    <inertial>
+      <mass value="3.2" />
+      <inertia ixx="0.11" iyy="0.16" izz="0.11" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="front_left_wheel_joint" type="continuous">
+    <parent link="front_left_suspension" />
+    <child link="front_left_wheel" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="rear_left_wheel">
+    <inertial>
+      <mass value="3.2" />
+      <inertia ixx="0.11" iyy="0.16" izz="0.11" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="rear_left_wheel_joint" type="continuous">
+    <parent link="rear_left_suspension" />
+    <child link="rear_left_wheel" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="front_right_wheel">
+    <inertial>
+      <mass value="3.2" />
+      <inertia ixx="0.11" iyy="0.16" izz="0.11" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="front_right_wheel_joint" type="continuous">
+    <parent link="front_right_suspension" />
+    <child link="front_right_wheel" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="rear_right_wheel">
+    <inertial>
+      <mass value="3.2" />
+      <inertia ixx="0.11" iyy="0.16" izz="0.11" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="rear_right_wheel_joint" type="continuous">
+    <parent link="rear_right_suspension" />
+    <child link="rear_right_wheel" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="mast_link">
+    <inertial>
+      <mass value="1.5" />
+      <inertia ixx="0.04" iyy="0.04" izz="0.02" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="mast_tube">
+      <origin xyz="0 0 0.2" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.042" length="0.72" />
+      </geometry>
+      <material name="mast_tube_mat">
+        <color rgba="0.6 0.65 0.69 1" />
+      </material>
+    </visual>
+    <visual name="mast_base">
+      <origin xyz="0 0 -0.15" rpy="0 0 0" />
+      <geometry>
+        <box size="0.23 0.22 0.12" />
+      </geometry>
+      <material name="mast_base_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="mast_mount" type="fixed">
+    <parent link="base_link" />
+    <child link="mast_link" />
+    <origin xyz="0.37 0.0 0.55" rpy="0 0 0" />
+  </joint>
+  <link name="lidar_link">
+    <inertial>
+      <mass value="0.35" />
+      <inertia ixx="0.003" iyy="0.003" izz="0.004" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="lower_case">
+      <origin xyz="0 0 -0.047" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.09" length="0.055" />
+      </geometry>
+      <material name="lower_case_mat">
+        <color rgba="0.12 0.15 0.19 1" />
+      </material>
+    </visual>
+    <visual name="laser_window">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.084" length="0.045" />
+      </geometry>
+      <material name="laser_window_mat">
+        <color rgba="0.06 0.07 0.08 1" />
+      </material>
+    </visual>
+    <visual name="cap">
+      <origin xyz="0 0 0.042" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.097" length="0.035" />
+      </geometry>
+      <material name="cap_mat">
+        <color rgba="0.6 0.65 0.69 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="lidar_mount" type="fixed">
+    <parent link="mast_link" />
+    <child link="lidar_link" />
+    <origin xyz="0.0 0.0 0.6399999999999999" rpy="0 0 0" />
+  </joint>
+  <link name="imu_link">
+    <inertial>
+      <mass value="0.08" />
+      <inertia ixx="0.001" iyy="0.001" izz="0.001" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="imu_mount" type="fixed">
+    <parent link="base_link" />
+    <child link="imu_link" />
+    <origin xyz="0.0 0.0 0.02" rpy="0 0 0" />
+  </joint>
+  <link name="camera_link">
+    <inertial>
+      <mass value="0.35" />
+      <inertia ixx="0.004" iyy="0.004" izz="0.004" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="stereo_head">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/head.obj" />
+      </geometry>
+      <material name="stereo_head_mat">
+        <color rgba="0.6 0.65 0.69 1" />
+      </material>
+    </visual>
+    <visual name="lens_-0.07">
+      <origin xyz="0.14 -0.07 0" rpy="0 1.5707963267948966 0" />
+      <geometry>
+        <cylinder radius="0.026" length="0.024" />
+      </geometry>
+      <material name="lens_-0.07_mat">
+        <color rgba="0.06 0.07 0.08 1" />
+      </material>
+    </visual>
+    <visual name="lens_0.07">
+      <origin xyz="0.14 0.07 0" rpy="0 1.5707963267948966 0" />
+      <geometry>
+        <cylinder radius="0.026" length="0.024" />
+      </geometry>
+      <material name="lens_0.07_mat">
+        <color rgba="0.06 0.07 0.08 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="camera_mount" type="fixed">
+    <parent link="mast_link" />
+    <child link="camera_link" />
+    <origin xyz="0.12 0.0 0.38" rpy="0 0 0" />
+  </joint>
+  <link name="camera_optical_frame" />
+  <joint name="camera_optical_joint" type="fixed">
+    <parent link="camera_link" />
+    <child link="camera_optical_frame" />
+    <origin xyz=".15 0 0" rpy="-1.832595714594046 0 -1.5707963267948966" />
+  </joint>
+  <link name="lamp_left">
+    <inertial>
+      <mass value="0.12" />
+      <inertia ixx="0.001" iyy="0.001" izz="0.001" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="lamp_left_mount" type="fixed">
+    <parent link="base_link" />
+    <child link="lamp_left" />
+    <origin xyz="0.7 0.23 0.11" rpy="0 0 0" />
+  </joint>
+  <link name="lamp_right">
+    <inertial>
+      <mass value="0.12" />
+      <inertia ixx="0.001" iyy="0.001" izz="0.001" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="lamp_right_mount" type="fixed">
+    <parent link="base_link" />
+    <child link="lamp_right" />
+    <origin xyz="0.7 -0.23 0.11" rpy="0 0 0" />
+  </joint>
+  <link name="drill_carriage">
+    <inertial>
+      <mass value="1.8" />
+      <inertia ixx="0.05" iyy="0.05" izz="0.02" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="lupex_drill_carriage_alloy">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_drill_carriage_alloy.obj" />
+      </geometry>
+      <material name="lupex_alloy">
+        <color rgba="0.4400 0.4900 0.5300 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_drill_carriage_light_alloy">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_drill_carriage_light_alloy.obj" />
+      </geometry>
+      <material name="lupex_light_alloy">
+        <color rgba="0.7200 0.7600 0.7700 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_drill_carriage_titanium">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_drill_carriage_titanium.obj" />
+      </geometry>
+      <material name="lupex_titanium">
+        <color rgba="0.2700 0.3100 0.3500 1.0000" />
+      </material>
+    </visual>
+  </link>
+  <link name="front_left_suspension">
+    <inertial>
+      <mass value="0.65" />
+      <inertia ixx="0.007" iyy="0.007" izz="0.007" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="lupex_front_left_suspension_alloy">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_front_left_suspension_alloy.obj" />
+      </geometry>
+      <material name="lupex_alloy">
+        <color rgba="0.4400 0.4900 0.5300 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_front_left_suspension_belt">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_front_left_suspension_belt.obj" />
+      </geometry>
+      <material name="lupex_belt">
+        <color rgba="0.3100 0.3200 0.3000 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_front_left_suspension_light_alloy">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_front_left_suspension_light_alloy.obj" />
+      </geometry>
+      <material name="lupex_light_alloy">
+        <color rgba="0.7200 0.7600 0.7700 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_front_left_suspension_titanium">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_front_left_suspension_titanium.obj" />
+      </geometry>
+      <material name="lupex_titanium">
+        <color rgba="0.2700 0.3100 0.3500 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_front_left_suspension_tread">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_front_left_suspension_tread.obj" />
+      </geometry>
+      <material name="lupex_tread">
+        <color rgba="0.6400 0.6300 0.5300 1.0000" />
+      </material>
+    </visual>
+  </link>
+  <joint name="front_left_suspension_joint" type="prismatic">
+    <parent link="base_link" />
+    <child link="front_left_suspension" />
+    <origin xyz="0.51 0.64 -0.17" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.1" upper="0.16" effort="180" velocity="0.65" />
+  </joint>
+  <link name="rear_left_suspension">
+    <inertial>
+      <mass value="0.65" />
+      <inertia ixx="0.007" iyy="0.007" izz="0.007" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="lupex_rear_left_suspension_alloy">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_rear_left_suspension_alloy.obj" />
+      </geometry>
+      <material name="lupex_alloy">
+        <color rgba="0.4400 0.4900 0.5300 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_rear_left_suspension_belt">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_rear_left_suspension_belt.obj" />
+      </geometry>
+      <material name="lupex_belt">
+        <color rgba="0.3100 0.3200 0.3000 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_rear_left_suspension_light_alloy">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_rear_left_suspension_light_alloy.obj" />
+      </geometry>
+      <material name="lupex_light_alloy">
+        <color rgba="0.7200 0.7600 0.7700 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_rear_left_suspension_titanium">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_rear_left_suspension_titanium.obj" />
+      </geometry>
+      <material name="lupex_titanium">
+        <color rgba="0.2700 0.3100 0.3500 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_rear_left_suspension_tread">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_rear_left_suspension_tread.obj" />
+      </geometry>
+      <material name="lupex_tread">
+        <color rgba="0.6400 0.6300 0.5300 1.0000" />
+      </material>
+    </visual>
+  </link>
+  <joint name="rear_left_suspension_joint" type="prismatic">
+    <parent link="base_link" />
+    <child link="rear_left_suspension" />
+    <origin xyz="-0.51 0.64 -0.17" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.1" upper="0.16" effort="180" velocity="0.65" />
+  </joint>
+  <link name="front_right_suspension">
+    <inertial>
+      <mass value="0.65" />
+      <inertia ixx="0.007" iyy="0.007" izz="0.007" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="lupex_front_right_suspension_alloy">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_front_right_suspension_alloy.obj" />
+      </geometry>
+      <material name="lupex_alloy">
+        <color rgba="0.4400 0.4900 0.5300 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_front_right_suspension_belt">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_front_right_suspension_belt.obj" />
+      </geometry>
+      <material name="lupex_belt">
+        <color rgba="0.3100 0.3200 0.3000 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_front_right_suspension_light_alloy">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_front_right_suspension_light_alloy.obj" />
+      </geometry>
+      <material name="lupex_light_alloy">
+        <color rgba="0.7200 0.7600 0.7700 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_front_right_suspension_titanium">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_front_right_suspension_titanium.obj" />
+      </geometry>
+      <material name="lupex_titanium">
+        <color rgba="0.2700 0.3100 0.3500 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_front_right_suspension_tread">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_front_right_suspension_tread.obj" />
+      </geometry>
+      <material name="lupex_tread">
+        <color rgba="0.6400 0.6300 0.5300 1.0000" />
+      </material>
+    </visual>
+  </link>
+  <joint name="front_right_suspension_joint" type="prismatic">
+    <parent link="base_link" />
+    <child link="front_right_suspension" />
+    <origin xyz="0.51 -0.64 -0.17" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.1" upper="0.16" effort="180" velocity="0.65" />
+  </joint>
+  <link name="rear_right_suspension">
+    <inertial>
+      <mass value="0.65" />
+      <inertia ixx="0.007" iyy="0.007" izz="0.007" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="lupex_rear_right_suspension_alloy">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_rear_right_suspension_alloy.obj" />
+      </geometry>
+      <material name="lupex_alloy">
+        <color rgba="0.4400 0.4900 0.5300 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_rear_right_suspension_belt">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_rear_right_suspension_belt.obj" />
+      </geometry>
+      <material name="lupex_belt">
+        <color rgba="0.3100 0.3200 0.3000 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_rear_right_suspension_light_alloy">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_rear_right_suspension_light_alloy.obj" />
+      </geometry>
+      <material name="lupex_light_alloy">
+        <color rgba="0.7200 0.7600 0.7700 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_rear_right_suspension_titanium">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_rear_right_suspension_titanium.obj" />
+      </geometry>
+      <material name="lupex_titanium">
+        <color rgba="0.2700 0.3100 0.3500 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_rear_right_suspension_tread">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_rear_right_suspension_tread.obj" />
+      </geometry>
+      <material name="lupex_tread">
+        <color rgba="0.6400 0.6300 0.5300 1.0000" />
+      </material>
+    </visual>
+  </link>
+  <joint name="rear_right_suspension_joint" type="prismatic">
+    <parent link="base_link" />
+    <child link="rear_right_suspension" />
+    <origin xyz="-0.51 -0.64 -0.17" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.1" upper="0.16" effort="180" velocity="0.65" />
+  </joint>
+  <link name="drill_bit">
+    <inertial>
+      <mass value="0.55" />
+      <inertia ixx="0.012" iyy="0.012" izz="0.002" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="lupex_drill_bit_light_alloy">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_drill_bit_light_alloy.obj" />
+      </geometry>
+      <material name="lupex_light_alloy">
+        <color rgba="0.7200 0.7600 0.7700 1.0000" />
+      </material>
+    </visual>
+    <visual name="lupex_drill_bit_titanium">
+      <geometry>
+        <mesh filename="__MODEL_DIR__/meshes/lupex_drill_bit_titanium.obj" />
+      </geometry>
+      <material name="lupex_titanium">
+        <color rgba="0.2700 0.3100 0.3500 1.0000" />
+      </material>
+    </visual>
+  </link>
+  <joint name="drill_feed_joint" type="prismatic">
+    <parent link="base_link" />
+    <child link="drill_carriage" />
+    <origin xyz="0 0 .18" rpy="0 0 0" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="0.52" effort="120" velocity="0.16" />
+  </joint>
+  <joint name="drill_spin_joint" type="continuous">
+    <parent link="drill_carriage" />
+    <child link="drill_bit" />
+    <origin xyz="0 0 -.12" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+  </joint>
+</robot>
