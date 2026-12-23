@@ -1,6 +1,0 @@
-<?xml version="1.0"?>
-<sdf version="1.9"><model name="luna_south_pole_terrain"><static>true</static><link name="surface">
-<collision name="regolith_collision"><geometry><mesh><uri>model://luna_south_pole_terrain/meshes/terrain_collision.obj</uri></mesh></geometry><surface><friction><ode><mu>0.8</mu><mu2>0.8</mu2></ode></friction></surface></collision>
-<visual name="regolith_visual"><geometry><mesh><uri>model://luna_south_pole_terrain/meshes/terrain.obj</uri></mesh></geometry><material><ambient>0.45 0.45 0.45 1</ambient><diffuse>0.78 0.78 0.78 1</diffuse><specular>0 0 0 1</specular><pbr><metal><albedo_map>model://luna_south_pole_terrain/meshes/regolith.png</albedo_map><roughness>0.95</roughness><metalness>0.0</metalness></metal></pbr></material></visual>
-<visual name="fine_debris"><geometry><mesh><uri>model://luna_south_pole_terrain/meshes/fine_debris.obj</uri></mesh></geometry><material><ambient>0.35 0.35 0.35 1</ambient><diffuse>0.35 0.35 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material></visual>
-</link></model></sdf>
