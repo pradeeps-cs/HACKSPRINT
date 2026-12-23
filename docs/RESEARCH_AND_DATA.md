@@ -21,6 +21,8 @@ flight-qualified or that it proves lunar water, ice or volatile resources.
 | AI training script | `LUNA_AI/train.py` | Recreates baseline weights | Uses generated random inputs and hand-written labels |
 | Mission sample log | `LUNA_Mission_Control/samples.json` | Runtime-generated synthetic sample reports | Generated at runtime, ignored by Git; not assay data |
 | Algorithm reference | `docs/ALGORITHMS.md` | Planner and state-estimation engineering context | Conceptual reference; exact mission implementations are not claimed |
+| Rover subsystem reference | `docs/ROVER_SUBSYSTEMS.md` | Component roles, current implementation mapping and official images | JAXA reference renders; not LunaBot hardware or sensor data |
+| Labeled subsystem dataset | `datasets/rover_subsystems/` | Proof-of-concept YOLO11 classifier training | Official JAXA reference renders; not real lunar sensor data |
 
 The repository does not currently contain a real lunar terrain dataset, real
 camera or depth labels, real rover telemetry, real GPR observations, real

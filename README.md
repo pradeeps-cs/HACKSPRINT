@@ -18,10 +18,14 @@ simulation/
     luna_south_pole_world/ Synthetic terrain package and Gazebo worlds
     run.sh                Start the complete isolated simulation
 
+datasets/
+  rover_subsystems/     Official JAXA reference images, labels and classifier
+
 docs/
   ALGORITHMS.md
   README.md
   RESEARCH_AND_DATA.md
+  ROVER_SUBSYSTEMS.md
 ```
 
 The Gazebo stack is the complete local demonstration and the recommended
@@ -30,6 +34,14 @@ starting point for rover-building work.
 For the collected data inventory, AI training workflow, simulation navigation
 behavior and public research links, see
 [docs/RESEARCH_AND_DATA.md](docs/RESEARCH_AND_DATA.md).
+
+For the rover subsystem architecture, official reference images, component
+roles and current simulation mapping, see
+[docs/ROVER_SUBSYSTEMS.md](docs/ROVER_SUBSYSTEMS.md).
+
+The proof-of-concept labeled classifier is in
+[datasets/rover_subsystems](datasets/rover_subsystems/README.md). It is
+trained from official JAXA reference renders, not live lunar sensor data.
 
 ## Start the Gazebo simulation
 
