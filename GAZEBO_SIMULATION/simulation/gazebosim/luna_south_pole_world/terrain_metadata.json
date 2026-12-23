@@ -1,0 +1,106 @@
+{
+  "extent_m": 100,
+  "grid_spacing_m": 0.5,
+  "gravity_m_s2": 1.62,
+  "craters": [
+    {
+      "x": 10,
+      "y": 8,
+      "nominal_diameter_m": 46,
+      "nominal_depth_m": 7.1,
+      "rim_height_m": 1.7
+    },
+    {
+      "x": -26,
+      "y": 26,
+      "nominal_diameter_m": 12.8,
+      "nominal_depth_m": 1.8,
+      "rim_height_m": 0.65
+    },
+    {
+      "x": 33,
+      "y": -29,
+      "nominal_diameter_m": 13.6,
+      "nominal_depth_m": 2.1,
+      "rim_height_m": 0.7
+    },
+    {
+      "x": -10,
+      "y": -20,
+      "nominal_diameter_m": 7.2,
+      "nominal_depth_m": 0.9,
+      "rim_height_m": 0.35
+    },
+    {
+      "x": 31,
+      "y": 32,
+      "nominal_diameter_m": 8.8,
+      "nominal_depth_m": 1.0,
+      "rim_height_m": 0.4
+    },
+    {
+      "x": -37,
+      "y": -7,
+      "nominal_diameter_m": 7.6,
+      "nominal_depth_m": 0.8,
+      "rim_height_m": 0.35
+    },
+    {
+      "x": -4,
+      "y": 39,
+      "nominal_diameter_m": 5.6,
+      "nominal_depth_m": 0.65,
+      "rim_height_m": 0.28
+    },
+    {
+      "x": 27,
+      "y": -6,
+      "nominal_diameter_m": 5.4,
+      "nominal_depth_m": 0.62,
+      "rim_height_m": 0.25
+    },
+    {
+      "x": -21,
+      "y": -38,
+      "nominal_diameter_m": 8.4,
+      "nominal_depth_m": 1.0,
+      "rim_height_m": 0.4
+    },
+    {
+      "x": 43,
+      "y": 5,
+      "nominal_diameter_m": 5.2,
+      "nominal_depth_m": 0.7,
+      "rim_height_m": 0.25
+    }
+  ],
+  "rocks": 152,
+  "waypoints_xyz_ground_m": {
+    "spawn_pad": [
+      -38,
+      -28,
+      0.12
+    ],
+    "approach": [
+      -35,
+      8,
+      -0.12270856035542946
+    ],
+    "mid_descent": [
+      -16,
+      8,
+      -3.487179487179487
+    ],
+    "crater_floor": [
+      10,
+      8,
+      -7.12598860660864
+    ],
+    "rim_reference": [
+      10,
+      31,
+      1.820147361844469
+    ]
+  },
+  "note": "Synthetic terrain; waypoint ground heights are not safe navigation paths. Add rover base clearance."
+}

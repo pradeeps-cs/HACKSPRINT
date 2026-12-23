@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<sdf version="1.9"><world name="luna_flat_test">
+<gravity>0 0 -1.62</gravity>
+<physics name="physics" type="ignored"><max_step_size>0.002</max_step_size><real_time_factor>1.0</real_time_factor></physics>
+<plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+<plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+<plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+<plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors"><render_engine>ogre2</render_engine></plugin>
+<plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu"/>
+<scene><ambient>.3 .3 .3 1</ambient><background>.025 .025 .025 1</background></scene>
+<light name="sun" type="directional"><direction>-0.6 0 -0.8</direction><diffuse>.9 .9 .9 1</diffuse><cast_shadows>true</cast_shadows></light>
+<model name="test_ground"><static>true</static><pose>0 0 -.1 0 0 0</pose><link name="floor"><collision name="floor_col"><geometry><box><size>30 30 .2</size></box></geometry></collision><visual name="ground"><geometry><box><size>30 30 .2</size></box></geometry><material><diffuse>.4 .4 .4 1</diffuse></material></visual></link></model>
+<include><uri>model://luna_rover</uri><pose>0 0 .57 0 0 0</pose></include>
+</world></sdf>

@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.8)
+project(luna_south_pole_world)
+find_package(ament_cmake REQUIRED)
+install(DIRECTORY worlds models launch DESTINATION share/${PROJECT_NAME})
+install(FILES terrain_metadata.json terrain_ground_truth.npz terrain_preview.png DESTINATION share/${PROJECT_NAME})
+ament_package()
